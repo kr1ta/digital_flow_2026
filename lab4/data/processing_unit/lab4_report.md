@@ -123,19 +123,8 @@ user_sta
 > |                    |   66    |   32    |   66    |
 > +--------------------+---------+---------+---------+
 
-## Просмотр базы данных
+## Итоговые отчёты
 
-Прописала
-```
-export ENV_DB = $(INNOVUS_IMPL_RUN_DIR)/db/DB.$(ENV_DESIGN).Route.enc
-```
-
-```
-module load cadence/DDI/23.10.000
-make innovus.debug
-```
-
-Дальше выполняю:
 ```
 file mkdir ./reports/final
 
@@ -162,14 +151,4 @@ check_drc -check_only all -out_file ./reports/final/drc.rpt
 
 ```
 make innovus.impl
-```
-
-Для запуска какой-то бд надо уточнить переменную
-```
-export ENV_DB = $(INNOVUS_IMPL_RUN_DIR)/db/DB.$(ENV_DESIGN).Route.enc
-```
-И потом
-```
-module load cadence/DDI/23.10.000
-make innovus.debug
 ```
