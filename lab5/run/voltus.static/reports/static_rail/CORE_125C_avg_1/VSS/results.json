@@ -1,0 +1,30 @@
+{
+    "created_on": "2026-Nov-29 17:11:28",
+    "creator": "voltus_rail",
+    "nominal_voltage": "0",
+    "is_power_net": "false",
+    "is_dynamic_analysis": "false",
+    "results": [
+        {
+            "type": "average",
+            "num_voltages": "1491",
+            "min_node_voltage": "5.4756617e-13",
+            "max_node_voltage": "0.00127511658",
+            "num_currents": "1491",
+            "min_tap_current": "-2.78463631e-06",
+            "max_tap_current": "-0",
+            "min_voltage_source_current": "5.4756616009399295e-05",
+            "max_voltage_source_current": "0.00023271171085070819",
+            "min_voltage_source_voltage": "5.4756616992349127e-13",
+            "max_voltage_source_voltage": "2.3271170147137754e-12",
+            "num_peak_currents": "1673",
+            "peak_current_file": "\/home\/krita\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.static\/reports\/static_rail\/CORE_125C_avg_1\/VSS\/voltus_rail.iavg",
+            "min_peak_current": "-9.9259588751010597e-05",
+            "max_peak_current": "0.00011742757487809286"
+        }
+    ],
+    "VC_SUM_Peak": "-0.000287468312",
+    "TC_SUM_Peak": "-0.000287468312",
+    "VC_SUM_Avg": "-0.000287468312",
+    "TC_SUM_Avg": "-0.000287468312"
+}

@@ -1,0 +1,102 @@
+
+#================================================
+# Matrix Solver Manager run time performance profile:
+	Stamp Matrix (1): 0.0003 user, 0.0000 system, 0.0003 real seconds
+	Factorize Matrix (1): 0.0027 user, 0.0000 system, 0.0027 real seconds
+	Solve Matrix (1): 0.0001 user, 0.0000 system, 0.0001 real seconds
+		Direct Solve (1): 0.0000 user, 0.0000 system, 0.0000 real seconds
+
+# Matrix Solver Manager memory performance profile:
+	Before DC Factorization: 1949.6040 peak virtual, 1949.6040 current virtual, 567.6200 peak resident, 88.6560 current resident mbytes
+	After DC Factorization: 1949.6040 peak virtual, 1949.6040 current virtual, 567.6200 peak resident, 89.0640 current resident mbytes
+#================================================
+
+#================================================
+# processing_unit_VSS:0 performance profile:
+	Stamping Stimulus:       0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (1764      ,	0.0282    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		VSource              (2         ,	0.0000    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Node                 (1581      ,	0.0190    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0013 user, 0.0000 system, 0.0014 real seconds
+	Forward Solve Time:     0.0000 user, 0.0000 system, 0.0000 real seconds
+	Backward Solve Time:    0.0000 user, 0.0000 system, 0.0000 real seconds
+#================================================
+
+#================================================
+# processing_unit_VDD:0 performance profile:
+	Stamping Stimulus:       0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping DC:             0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (1812      ,	0.0290    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		VSource              (2         ,	0.0000    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Node                 (1626      ,	0.0195    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0011 user, 0.0000 system, 0.0011 real seconds
+	Forward Solve Time:     0.0000 user, 0.0000 system, 0.0000 real seconds
+	Backward Solve Time:    0.0000 user, 0.0000 system, 0.0000 real seconds
+#================================================
+
+#================================================
+# Matrix Solver Manager run time performance profile:
+	Stamp Matrix (400): 0.0548 user, 0.0584 system, 0.1132 real seconds
+	Factorize Matrix (2): 0.0039 user, 0.0011 system, 0.0049 real seconds
+	Solve Matrix (400): 0.0101 user, 0.0137 system, 0.0238 real seconds
+		Direct Solve (400): 0.0004 user, 0.0005 system, 0.0009 real seconds
+
+# Matrix Solver Manager memory performance profile:
+	Before DC Factorization: 2147.6000 peak virtual, 2147.6000 current virtual, 567.6200 peak resident, 98.2360 current resident mbytes
+	After DC Factorization: 2147.6000 peak virtual, 2147.6000 current virtual, 567.6200 peak resident, 98.2360 current resident mbytes
+	Before Transient Factorization: 2147.6080 peak virtual, 2147.6080 current virtual, 567.6200 peak resident, 104.8600 current resident mbytes
+	After Transient Factorization: 2147.6080 peak virtual, 2147.6080 current virtual, 567.6200 peak resident, 105.0120 current resident mbytes
+#================================================
+
+#================================================
+# processing_unit_VSS:0 performance profile:
+	Stamping Stimulus:       0.0009 user, 0.0009 system, 0.0019 real seconds
+	Stamping DC:             0.0002 user, 0.0001 system, 0.0003 real seconds
+	Stamping Transient:      0.0000 user, 0.0002 system, 0.0002 real seconds
+	Stamping Transient Step: 0.0259 user, 0.0248 system, 0.0507 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (1764      ,	0.0282    M):  0.0005 user, 0.0005 system, 0.0010 real seconds
+		GroundCap            (942       ,	0.0151    M):  0.0012 user, 0.0011 system, 0.0023 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 942       )
+		GroundSeriesRC       (712       ,	0.0228    M):  0.0012 user, 0.0011 system, 0.0023 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 712       )
+		VSource              (2         ,	0.0000    M):  0.0005 user, 0.0005 system, 0.0009 real seconds
+		Node                 (1581      ,	0.0190    M):  0.0005 user, 0.0004 system, 0.0009 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0014 user, 0.0009 system, 0.0023 real seconds
+	Forward Solve Time:     0.0018 user, 0.0025 system, 0.0043 real seconds
+	Backward Solve Time:    0.0018 user, 0.0024 system, 0.0042 real seconds
+#================================================
+
+#================================================
+# processing_unit_VDD:0 performance profile:
+	Stamping Stimulus:       0.0008 user, 0.0010 system, 0.0018 real seconds
+	Stamping DC:             0.0000 user, 0.0002 system, 0.0003 real seconds
+	Stamping Transient:      0.0000 user, 0.0002 system, 0.0002 real seconds
+	Stamping Transient Step: 0.0236 user, 0.0272 system, 0.0509 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (1812      ,	0.0290    M):  0.0005 user, 0.0005 system, 0.0010 real seconds
+		GroundCap            (1000      ,	0.0160    M):  0.0011 user, 0.0011 system, 0.0023 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 1000      )
+		GroundSeriesRC       (712       ,	0.0228    M):  0.0011 user, 0.0012 system, 0.0023 real seconds
+			Run at 1 jobs:
+			* Job (1 ): range is [0         	--	 712       )
+		VSource              (2         ,	0.0000    M):  0.0005 user, 0.0005 system, 0.0010 real seconds
+		Node                 (1626      ,	0.0195    M):  0.0004 user, 0.0005 system, 0.0009 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0022 user, 0.0000 system, 0.0022 real seconds
+	Forward Solve Time:     0.0019 user, 0.0025 system, 0.0042 real seconds
+	Backward Solve Time:    0.0018 user, 0.0024 system, 0.0043 real seconds
+#================================================

@@ -1,0 +1,1130 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
+Options:	-stylus -log /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/logs/voltus_static.log -init /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.static.tcl 
+Date:		Sun Nov 29 17:10:40 2026
+Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[17:10:41.357235] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_2330_xRrT4Y'.
+#@ Processing -execute option
+@voltus 1> 
+#@ Processing -files option
+Sourcing tcl/tk file '/home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.static.tcl' ...
+@voltus 1> source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.static.tcl
+#@ Begin verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.static.tcl (pre)
+@file 1: # ============================================================
+@file 2: # Voltus 20.10 Common UI static power and IR drop
+@file 3: # ============================================================
+@file 4: # Example for a single always-on VDD/VSS domain.
+@file 5: # Run make voltus.static from the project root after make voltus.pgv.
+@file 6: # The Makefile supplies the settings. The design database supplies MMMC, Liberty, and SDC.
+@file 7:
+@file 8: # ============================================================
+@file 9: # Inputs
+@file 10: # ============================================================
+@file 11: set DESIGN_DB $::env(VOLTUS_DESIGN_DB)
+@file 12: set SPEF_FILE $::env(VOLTUS_SPEF_FILE)
+@file 13:
+@file 14: set ANALYSIS_VIEW $::env(VOLTUS_ANALYSIS_VIEW)
+@file 15: set RC_CORNER $::env(VOLTUS_RC_CORNER)
+@file 16:
+@file 17: set VOLTAGE $::env(VOLTUS_VOLTAGE)
+@file 18: set IR_DROP_FRACTION $::env(VOLTUS_IR_DROP_FRACTION)
+@file 19: set TEMPERATURE $::env(VOLTUS_TEMPERATURE)
+@file 20:
+@file 21: set POWER_NET $::env(VOLTUS_POWER_NET)
+@file 22: set GROUND_NET $::env(VOLTUS_GROUND_NET)
+@file 23:
+@file 24: set PGV_FILE $::env(VOLTUS_PGV_LIBRARY)
+@file 25: set VDD_PAD_FILE $::env(VOLTUS_VDD_PAD_FILE)
+@file 26: set VSS_PAD_FILE $::env(VOLTUS_VSS_PAD_FILE)
+@file 27:
+@file 28: set INPUT_ACTIVITY $::env(VOLTUS_INPUT_ACTIVITY)
+@file 29: set ACTIVITY_PERIOD $::env(VOLTUS_ACTIVITY_PERIOD)
+@file 30: set CLOCK_GATE_RATIO $::env(VOLTUS_CLOCK_GATE_RATIO)
+@file 31:
+@file 32: set POWER_DIR $::env(VOLTUS_STATIC_POWER_DIR)
+@file 33: set RAIL_DIR $::env(VOLTUS_STATIC_RAIL_DIR)
+@file 34:
+@file 35: if {$ANALYSIS_VIEW eq "" || $RC_CORNER eq ""} {...}
+@file 38:
+@file 39: file mkdir $POWER_DIR $RAIL_DIR
+@file 40:
+@file 41: # ============================================================
+@file 42: # Load the design and signal parasitics
+@file 43: # ============================================================
+@file 44: namespace eval ::gpsPrivate {}
+@file 45:
+@@file 46: read_db -physical_data $DESIGN_DB
+**WARN: (IMPIMEX-4008):	Variable '::dft::debug_attribute' is no longer supported in user data manager and will be ignored.
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Set Default Input Pin Transition as 0.1 ps.
+Set Using Default Delay Limit as 1000.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**ERROR: (IMPSYT-6790):	Failed to load file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/root.init
+Loading design 'processing_unit' saved by 'Innovus' '23.10-p003_1' on 'Sun Nov 29 15:29:10 2026'.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+Reading typ timing library '/home/krita/Desktop/digital_flow_2026/PDK/NanGate45/lib/NangateOpenCellLibrary_typical.lib' ...
+Read 135 cells in library 'NangateOpenCellLibrary' 
+typ
+typ
+
+Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/libs/lef/NangateOpenCellLibrary.tech.lef ...
+
+Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/libs/lef/NangateOpenCellLibrary.macro.mod.lef ...
+Set DBUPerIGU to M2 pitch 380.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/viewDefinition.tcl
+#% Begin Load netlist data ... (date=11/29 17:11:06, mem=1470.9M)
+*** Begin netlist parsing (mem=1576.4M) ***
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC1_X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC0_X1' is defined in LEF but not in the timing library.
+Reading verilogBinary netlist '/home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1740.445M, initial mem = 803.562M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1740.4M) ***
+#% End Load netlist data ... (date=11/29 17:11:06, total cpu=0:00:00.7, real=0:00:00.0, peak res=1573.5M, current mem=1565.4M)
+Set top cell to processing_unit.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC1_X1' in timing library 'NangateOpenCellLibrary'.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC0_X1' in timing library 'NangateOpenCellLibrary'.
+Building hierarchical netlist for Cell processing_unit ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 136 modules.
+** info: there are 712 stdCell insts.
+** info: there are 0 insts with no signal pins.
+
+*** Memory Usage v#1 (Current mem = 2106.449M, initial mem = 803.562M) ***
+*info: set bottom ioPad orient R0
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Loading preference file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayBusGuideAsLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for set_db is ignored because only Quantus QRC extraction mode, that is, 'extract_rc_engine post_route extract_rc_effort_level signoff' is supported in Voltus IC Power Integrity Solution. To avoid this message, remove this option from your scripts.
+add_rings command will avoid shorts while creating rings.
+add_rings command will disallow rings to go over rows.
+add_rings command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+Change floorplan default-technical-site to 'FreePDK45_38x28_10R_NP_162NW_34O'.
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+/home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/mmmc/modes/func/func.sdc
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 7
+List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+Reading floorplan file - /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.fp.gz (mem = 2331.6M).
+#% Begin Load floorplan data ... (date=11/29 17:11:08, mem=2117.4M)
+*info: reset 905 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 402420 402420)
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.fp.spr.gz (Created by Innovus v23.10-p003_1 on Sun Nov 29 15:29:09 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+12 swires and 10 svias were compressed
+12 swires and 10 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2118.3M, current mem=2118.3M)
+There are 1 nets with weight being set
+There are 1 nets with bottomPreferredRoutingLayer being set
+There are 1 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+#% End Load floorplan data ... (date=11/29 17:11:08, total cpu=0:00:00.1, real=0:00:00.0, peak res=2130.6M, current mem=2130.6M)
+#% Begin Load SymbolTable ... (date=11/29 17:11:08, mem=2130.6M)
+#% End Load SymbolTable ... (date=11/29 17:11:08, total cpu=0:00:00.0, real=0:00:01.0, peak res=2131.0M, current mem=2131.0M)
+Loading place ...
+#% Begin Load placement data ... (date=11/29 17:11:09, mem=2131.0M)
+Reading placement file - /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v23.10-p003_1 on Sun Nov 29 15:29:09 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2347.6M) ***
+Total net length = 8.400e+03 (4.525e+03 3.875e+03) (ext = 3.453e+03)
+#% End Load placement data ... (date=11/29 17:11:09, total cpu=0:00:00.1, real=0:00:00.0, peak res=2131.6M, current mem=2131.6M)
+Reading PG file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.pg.gz, version#2, (Created by Innovus v23.10-p003_1 on       Sun Nov 29 15:29:09 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2344.6M) ***
+#% Begin Load routing data ... (date=11/29 17:11:09, mem=2131.7M)
+Reading routing file - /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.route.gz.
+Reading Innovus routing data (Created by Innovus v23.10-p003_1 on Sun Nov 29 15:29:10 2026 Format: 23.1) ...
+*** Total 905 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2344.6M) ***
+#% End Load routing data ... (date=11/29 17:11:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=2132.1M, current mem=2132.1M)
+Reading property file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2347.6M) ***
+typ
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Extraction setup Started for TopCell processing_unit 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: typ
+    RC-Corner Name        : typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+#% Begin Load power constraints ... (date=11/29 17:11:09, mem=2133.2M)
+source /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/processing_unit_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=11/29 17:11:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=2140.1M, current mem=2140.1M)
+typ
+#% Begin load AAE data ... (date=11/29 17:11:09, mem=2154.7M)
+AAE DB initialization (MEM=2395.07 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=11/29 17:11:10, total cpu=0:00:00.6, real=0:00:01.0, peak res=2160.1M, current mem=2160.1M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 33 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/func was created. It contains 33 sinks and 1 sources.
+  The skew group clk/func was created. It contains 33 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:06.4, real=0:00:07.0, peak res=2185.2M, current mem=2164.4M)
+@file 47:
+@@file 48: read_spef \
+    -rc_corner $RC_CORNER \
+    -decoupled \
+    $SPEF_FILE
+
+SPEF files for RC Corner typ:
+Top-level spef file '/home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/out/processing_unit.typ.spef.gz'.
+Start spef parsing (MEM=2396.07).
+SPEF file /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/out/processing_unit.typ.spef.gz.
+Number of Resistors     : 13698
+Number of Ground Caps   : 11704
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=2409.07 CPU=0:00:00.1 REAL=0:00:00.0).
+33 nets are missing in SPEF file. The names of these nets are saved in ./typ.missing_nets.rpt.
+@file 52:
+@file 53: set_power_rail $POWER_NET -power -voltage $VOLTAGE -force
+**WARN: (UI-636):	The set_power_rail command is found after the read_spef command. All power supplies must be set prior to reading in the SPEF. This might cause issues while saving/restoring RCDB or subsequent stability issues. Correct the Tcl file and re-run.
+*INFO: createPowerSupply VDD  -power -voltage 1.100
+@file 54: set_power_rail $GROUND_NET -ground
+**WARN: (UI-636):	The set_power_rail command is found after the read_spef command. All power supplies must be set prior to reading in the SPEF. This might cause issues while saving/restoring RCDB or subsequent stability issues. Correct the Tcl file and re-run.
+*INFO: createPowerSupply VSS -ground -voltage 0.000
+@file 55:
+@file 56: # ============================================================
+@file 57: # Calculate average power and save average currents
+@file 58: # ============================================================
+@@file 59: set_db power_view $ANALYSIS_VIEW
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+@@file 60: set_db power_method static
+@@file 61: set_db power_write_static_currents true
+@@file 62: set_db power_write_db true
+@@file 63: set_db power_db_name static_power.db
+@@file 64: set_db power_grid_libraries [list $PGV_FILE]
+@file 65:
+@@file 66: set_power_output_dir $POWER_DIR
+@file 67:
+@@file 68: set_default_switching_activity -reset
+@@file 69: set_switching_activity -reset
+@file 70:
+@file 71: # Use the Liberty time unit for ACTIVITY_PERIOD to normalize switching activity.
+@file 72: # Clock constraints come from the SDC.
+@@file 73: set_default_switching_activity \
+    -input_activity $INPUT_ACTIVITY \
+    -period $ACTIVITY_PERIOD \
+    -clock_gates_output_ratio $CLOCK_GATE_RATIO
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 125MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+@file 77:
+@file 78: # If the design has a reset input, set it to its inactive state.
+@file 79: # The example below applies to an active-high rst input.
+@file 80: # set_switching_activity -input_port rst -activity 0.0 -duty 0.0
+@file 81:
+@@file 82: propagate_activity
+AAE_INFO: opIsDesignInPostRouteState() is 1
+**ERROR: (IMPESI-4001):	CTE single analysis mode does not support SI analysis. It continues with -siAware false.
+#################################################################################
+# Design Name: processing_unit
+# Design Mode: 45nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2237.25)
+End delay calculation. (MEM=2289.35 CPU=0:00:00.4 REAL=0:00:00.0)
+/home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/mmmc/modes/func/func.sdc
+End delay calculation (fullDC). (MEM=2288.61 CPU=0:00:00.5 REAL=0:00:01.0)
+clk(100MHz) CK: assigning clock clk to net clk
+
+Starting Levelizing
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 10%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 20%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 30%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 40%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 50%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 60%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 70%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 80%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 90%
+
+Finished Levelizing
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+
+Starting Activity Propagation
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 10%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 20%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 30%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 40%
+
+Finished Activity Propagation
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+@file 83:
+@@file 84: report_power -out_file static.rpt
+env CDS_WORKAREA is set to /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+           1.1V	    VDD
+/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/out/pgv/tech_pgv/techonly.cl
+Using Power View: typ.
+Load RC corner of view typ
+
+Begin Power Analysis
+
+             0V	    VSS
+           1.1V	    VDD
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2268.45MB/4693.83MB/2268.58MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2268.59MB/4693.83MB/2268.60MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+clk(100MHz) CK: assigning clock clk to net clk
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2268.74MB/4693.83MB/2268.74MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2268.76MB/4693.83MB/2268.76MB)
+
+Begin Processing Signal Activity
+
+
+Starting Activity Propagation
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 10%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 20%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 30%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 40%
+
+Finished Activity Propagation
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2268.80MB/4693.83MB/2268.80MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 0
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+
+
+
+Starting Calculating power
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+ ... Calculating switching power
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 10%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 20%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 30%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 40%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 60%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 70%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 80%
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT): 90%
+
+Finished Calculating power
+2026-Nov-29 17:11:12 (2026-Nov-29 14:11:12 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2269.90MB/4694.83MB/2269.90MB)
+
+Begin Processing User Attributes
+
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2269.90MB/4694.83MB/2269.96MB)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2269.96MB/4694.83MB/2269.97MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2269.97MB/4694.83MB/2269.97MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2270.04MB/4694.83MB/2270.04MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.17025213 	   53.8406%
+Total Switching Power:       0.11760822 	   37.1925%
+Total Leakage Power:         0.02835482 	    8.9669%
+Total Power:                 0.31621517
+-----------------------------------------------------------------------------------------
+** WARN:  (VOLTUS_POWR-3424): Cell AOI21_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR3_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell XNOR2_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NAND3_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AND2_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell DFF_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUF_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NAND2_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NOR2_X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AND2_X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI33_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR2_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI22_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI21_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NOR2_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI221_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AOI221_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI21_X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell FA_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AOI22_X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3424) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2270.58MB/4694.83MB/2270.62MB)
+
+Begin Creating Binary Database
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2791.42MB/6241.25MB/2791.43MB)
+
+Output file is /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/out/static_power/static.rpt
+@file 85:
+@file 86: # ============================================================
+@file 87: # Configure static rail analysis
+@file 88: # ============================================================
+@@file 89: set_rail_analysis_config \
+    -method static \
+    -accuracy xd \
+    -analysis_view $ANALYSIS_VIEW \
+    -temperature $TEMPERATURE \
+    -power_grid_libraries [list $PGV_FILE] \
+    -enable_rlrp_analysis true
+typ
+**WARN: (VOLTUS-1007):	The distributed processing (DP) mode will be made obsolete in a future release and it is recommended to use the Extensively Parallel (XP) mode. The obsolete DP mode still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your scripts to use the set_rail_analysis_mode -enable_xp true..
+typ
+**WARN: (VOLTUS-1179):	Settings of all PG nets have been reset to default due to change in the analysis view using set_rail_analysis_mode. Re-run set_pg_nets to set threshold values based on design requirements.
+@file 96:
+@@file 97: set_pg_nets -net $POWER_NET -voltage $VOLTAGE
+@@file 98: set_pg_nets -net $GROUND_NET -voltage 0.0
+@file 99:
+@file 100: # Use CORE as the name of the VDD/VSS analysis domain.
+@@file 101: set_rail_analysis_domain \
+    -domain_name CORE \
+    -power_nets $POWER_NET \
+    -ground_nets $GROUND_NET \
+    -threshold $IR_DROP_FRACTION
+@file 106: # suspend
+@file 107: # ============================================================
+@file 108: # Set ideal supply source locations
+@file 109: # ============================================================
+@@file 110: set_power_pads -reset
+@file 111:
+@@file 112: set_power_pads \
+    -net $POWER_NET \
+    -format xy \
+    -file $VDD_PAD_FILE
+@file 116:
+@@file 117: set_power_pads \
+    -net $GROUND_NET \
+    -format xy \
+    -file $VSS_PAD_FILE
+@file 121:
+@file 122: # ============================================================
+@file 123: # Load average currents and run static rail analysis
+@file 124: # ============================================================
+@@file 125: set_power_data -reset
+@file 126:
+@@file 127: set_power_data \
+    -format current [list \
+        $POWER_DIR/static_${POWER_NET}.ptiavg \
+        $POWER_DIR/static_${GROUND_NET}.ptiavg \
+    ]
+@file 132:
+@@file 133: report_rail \
+    -output_dir $RAIL_DIR \
+    -type domain \
+    CORE
+Both domain threshold and net threshold of associated nets have been specified for domain CORE. Net threshold will be used.
+
+
+Started Rail Analysis at 17:11:13 11/29/2026
+
+
+Multi-CPU Configuration:
+	#CPU: 1
+	Mode: local
+	Host: miet-cad-edu
+
+
+
+Running OCI  extraction for /tmp/ssv_tmpdir_2330_xRrT4Y/eps_out_2330.def.gz ...
+
+INFO: Ignoring filler cells during extraction.
+
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Preparing Data for Parasitic Extraction
+Number of cell instances that miss model definition from library (.cl): 5
+Please see ./work/missingLibModelCell.out for model names. Those cells will be ignored in analysis.
+Extracting following DFM effects:
+MetalFill        : n/a
+WEE Effects      : n/a
+Erosion Effects  : n/a
+T/B Enlargements : n/a
+R(w) Effects     : n/a
+R(w,s) Effects   : n/a
+R(sw,st) Effects : n/a
+TC(w) Effects    : n/a
+Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:01, real=0:00:01, mem(process/total/peak)=19.68MB/8227.69MB/3378.00MB)
+
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Parasitic Extraction
+Extracting Progress:
+    0% at 17:11:16 11/29/2026
+   50% at 17:11:21 11/29/2026
+  100% at 17:11:26 11/29/2026
+Ended Parasitic Extraction: (cpu=0:00:01, real=0:00:10, mem(process/total/peak)=7.86MB/6674.26MB/3378.00MB)
+
+
+Analyze Rail Settings:
+	Temp directory: /tmp/ssv_tmpdir_2330_xRrT4Y
+	Output directory: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail
+	Run directory: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/
+
+
+Invoking: "/local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/voltus_rail_smg.VSS.cmd -l /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/voltus_rail_smg.VSS.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 1490
+    Top Level grid node: 1490
+      Top level interface node: 712
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 1673
+    Top Level grid element: 1673
+    Cell internal element: 0
+- INST
+  Instance logically connected: 712
+    Tech: 712
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 712
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=26.97MB/6668.05MB/3378.00MB)
+Invoking: "/local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/voltus_rail_smg.VDD.cmd -l /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/voltus_rail_smg.VDD.log" ...
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 125
+
+Grid Statistics of Net VDD:
+- NODE
+  Total node: 1534
+    Top Level grid node: 1534
+      Top level interface node: 712
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 1720
+    Top Level grid element: 1720
+    Cell internal element: 0
+- INST
+  Instance logically connected: 712
+    Tech: 712
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 712
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=26.98MB/6668.05MB/3378.00MB)
+
+Begin Preparing Data for Rail Analysis
+
+Net VSS
+  Power Pin Location File: /home/krita/Desktop/digital_flow_2026/lab5/data/processing_unit/VSS.pp
+  # Voltage Source Added/Total (%): 2/2 (100.00%)
+
+  Power Database: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/out/static_power/static_VSS.ptiavg
+  # Current Taps Matched/Total (%): 712/712 (100.00%)
+  # Instances Matched: 712
+
+Net VDD
+  Power Pin Location File: /home/krita/Desktop/digital_flow_2026/lab5/data/processing_unit/VDD.pp
+  # Voltage Source Added/Total (%): 2/2 (100.00%)
+
+  Power Database: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/out/static_power/static_VDD.ptiavg
+  # Current Taps Matched/Total (%): 712/712 (100.00%)
+  # Instances Matched: 712
+
+Begin PowerGrid Integrity Analysis
+
+Begin Redistribute Disconnected Cap
+Ended Redistribute Disconnected Cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=81.86MB/8143.41MB/3378.00MB)
+
+Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=82.79MB/8143.41MB/3378.00MB)
+
+Ended Preparing Data for Rail Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=82.16MB/8143.41MB/3378.00MB)
+
+
+Begin Steady-State Analysis
+Ended Steady-State Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=86.48MB/8151.16MB/3378.00MB)
+
+
+Begin Report Generation
+
+
+Net VSS:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     metal2                       366         364          0          2
+1     via1                           0         244          0          0
+2     metal1                      1124        1065        698          0
+                            ----------  ----------  ---------  ---------
+3     Circuit total               1491        1673        698          2
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.02MB/8151.15MB/3378.00MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.17MB/8151.15MB/3378.00MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0
+  Threshold: 0.011
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.455mV, 1.275mV
+    Range 1(   1.116mV  -     1.275mV ):        62 (  4.16%)
+    Range 2(   0.956mV  -     1.116mV ):        81 (  5.44%)
+    Range 3(   0.797mV  -     0.956mV ):       173 ( 11.61%)
+    Range 4(   0.638mV  -     0.797mV ):       282 ( 18.93%)
+    Range 5(   0.478mV  -     0.638mV ):       184 ( 12.35%)
+    Range 6(   0.319mV  -     0.478mV ):        62 (  4.16%)
+    Range 7(   0.159mV  -     0.319mV ):        26 (  1.74%)
+    Range 8(    0.000V  -     0.159mV ):       620 ( 41.61%)
+    Layer with maximum IR Drop:  metal1
+      metal2: 9.3432e-05 [0 - 9.3432e-05]
+      metal1: 0.0012749 [2.0187e-07 - 0.0012751]
+  IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.60MB/8151.16MB/3378.00MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0
+  Threshold: 0.011
+  Minimum, Average, Maximum IR Drop: 0.000V, 0.455mV, 1.275mV
+    Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
+    Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
+    Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
+    Range 4(   8.250mV  -     9.167mV ):         0 (  0.00%)
+    Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
+    Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
+    Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -     5.500mV ):      1490 (100.00%)
+    Layer with maximum IR Drop:  metal1
+      metal2: 9.3432e-05 [0 - 9.3432e-05]
+      metal1: 0.0012749 [2.0187e-07 - 0.0012751]
+  IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.60MB/8151.16MB/3378.00MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: -2.785uA, -0.412uA, -41.627nA
+  Total Current: -0.287mA
+    Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+    Range 2(  -1.000mA  -  -100.000uA ):         0 (  0.00%)
+    Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+    Range 4( -10.000uA  -    -1.000uA ):        80 ( 11.46%)
+    Range 5(  -1.000uA  -  -100.000nA ):       507 ( 72.64%)
+    Range 6(-100.000nA  -   -10.000nA ):       111 ( 15.90%)
+    Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
+    Range 8(  -1.000nA  -      0.000A ):         0 (  0.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.71MB/8151.16MB/3378.00MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.105mV, 0.744mV, 1.275mV
+    Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
+    Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
+    Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
+    Range 4(   8.250mV  -     9.167mV ):         0 (  0.00%)
+    Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
+    Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
+    Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
+    Range 8(  -1.000uV  -     5.500mV ):       698 (100.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.83MB/8151.16MB/3378.00MB)
+
+
+Begin Effective Instance Voltage Report Generation
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.91MB/8151.16MB/3378.00MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: 54.757uA, 0.144mA, 0.233mA
+  Total Current: 0.287mA
+    Range 1(   0.210mA  -     0.233mA ):         1 ( 50.00%)
+    Range 2(   0.188mA  -     0.210mA ):         0 (  0.00%)
+    Range 3(   0.166mA  -     0.188mA ):         0 (  0.00%)
+    Range 4(   0.144mA  -     0.166mA ):         0 (  0.00%)
+    Range 5(   0.121mA  -     0.144mA ):         0 (  0.00%)
+    Range 6(  99.245uA  -     0.121mA ):         0 (  0.00%)
+    Range 7(  77.001uA  -    99.245uA ):         0 (  0.00%)
+    Range 8(  54.751uA  -    77.001uA ):         1 ( 50.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=561.96MB/8151.16MB/3378.00MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 3.810uA, 0.117mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         2 (  0.12%)
+    Range 3(  10.000uA  -   100.000uA ):       189 ( 11.30%)
+    Range 4(   1.000uA  -    10.000uA ):       664 ( 39.69%)
+    Range 5(   0.100uA  -     1.000uA ):       300 ( 17.93%)
+    Range 6(  10.000nA  -     0.100uA ):       390 ( 23.31%)
+    Range 7(   1.000nA  -    10.000nA ):       122 (  7.29%)
+    Range 8(    0.000A  -     1.000nA ):         6 (  0.36%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.27MB/8151.16MB/3378.00MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 18.691uV, 1.249mV
+    Range 1(   1.092mV  -     1.249mV ):         3 (  0.18%)
+    Range 2(   0.936mV  -     1.092mV ):         2 (  0.12%)
+    Range 3(   0.780mV  -     0.936mV ):         4 (  0.24%)
+    Range 4(   0.624mV  -     0.780mV ):         5 (  0.30%)
+    Range 5(   0.468mV  -     0.624mV ):         5 (  0.30%)
+    Range 6(   0.312mV  -     0.468mV ):        10 (  0.60%)
+    Range 7(   0.156mV  -     0.312mV ):         6 (  0.36%)
+    Range 8(    0.000V  -     0.156mV ):      1638 ( 97.91%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.30MB/8151.16MB/3378.00MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.30MB/8151.16MB/3378.00MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.34MB/8151.16MB/3378.00MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 26.372Ohm, 66.525Ohm, 108.170Ohm
+    Range 1(   97.945Ohm  -    108.181Ohm ):        54 (  7.58%)
+    Range 2(   87.721Ohm  -     97.945Ohm ):        93 ( 13.06%)
+    Range 3(   77.496Ohm  -     87.721Ohm ):        93 ( 13.06%)
+    Range 4(   67.271Ohm  -     77.496Ohm ):       116 ( 16.29%)
+    Range 5(   57.046Ohm  -     67.271Ohm ):       113 ( 15.87%)
+    Range 6(   46.821Ohm  -     57.046Ohm ):        78 ( 10.96%)
+    Range 7(   36.596Ohm  -     46.821Ohm ):        83 ( 11.66%)
+    Range 8(   26.369Ohm  -     36.596Ohm ):        82 ( 11.52%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.50MB/8151.16MB/3378.00MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.50MB/8151.16MB/3378.00MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.53MB/8151.16MB/3378.00MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 0
+  # Weakly Connected Metal Segments: 0
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.60MB/8151.16MB/3378.00MB)
+
+
+
+Net VDD:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     metal2                       374         372          0          2
+1     via1                           0         248          0          0
+2     metal1                      1160        1100        688          0
+                            ----------  ----------  ---------  ---------
+3     Circuit total               1535        1720        688          2
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.63MB/8151.15MB/3378.00MB)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.63MB/8151.15MB/3378.00MB)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 1.1
+  Threshold: 1.089
+  Minimum, Average, Maximum IR Drop: 1.099V, 1.100V, 1.100V
+    Range 1(    1.099V  -      1.099V ):        23 (  1.50%)
+    Range 2(    1.099V  -      1.099V ):        29 (  1.89%)
+    Range 3(    1.099V  -      1.099V ):       110 (  7.17%)
+    Range 4(    1.099V  -      1.099V ):       283 ( 18.45%)
+    Range 5(    1.099V  -      1.100V ):       225 ( 14.67%)
+    Range 6(    1.100V  -      1.100V ):       174 ( 11.34%)
+    Range 7(    1.100V  -      1.100V ):        56 (  3.65%)
+    Range 8(    1.100V  -      1.100V ):       634 ( 41.33%)
+    Layer with maximum IR Drop:  metal1
+      metal2: 9.5844e-05 [1.0999 - 1.1]
+      metal1: 0.0011787 [1.0988 - 1.1]
+  IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.73MB/8151.16MB/3378.00MB)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 1.1
+  Threshold: 1.089
+  Minimum, Average, Maximum IR Drop: 1.099V, 1.100V, 1.100V
+    Range 1(    1.089V  -      1.089V ):         0 (  0.00%)
+    Range 2(    1.089V  -      1.090V ):         0 (  0.00%)
+    Range 3(    1.090V  -      1.091V ):         0 (  0.00%)
+    Range 4(    1.091V  -      1.092V ):         0 (  0.00%)
+    Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
+    Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
+    Range 7(    1.094V  -      1.095V ):         0 (  0.00%)
+    Range 8(    1.095V  -      1.100V ):      1534 (100.00%)
+    Layer with maximum IR Drop:  metal1
+      metal2: 9.5844e-05 [1.0999 - 1.1]
+      metal1: 0.0011787 [1.0988 - 1.1]
+  IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.73MB/8151.16MB/3378.00MB)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 41.627nA, 0.418uA, 2.785uA
+  Total Current: 0.287mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+    Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
+    Range 4(   1.000uA  -    10.000uA ):        83 ( 12.06%)
+    Range 5( 100.000nA  -     1.000uA ):       495 ( 71.95%)
+    Range 6(  10.000nA  -   100.000nA ):       110 ( 15.99%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.73MB/8151.16MB/3378.00MB)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 1.099V, 1.099V, 1.100V
+    Range 1(    1.089V  -      1.089V ):         0 (  0.00%)
+    Range 2(    1.089V  -      1.090V ):         0 (  0.00%)
+    Range 3(    1.090V  -      1.091V ):         0 (  0.00%)
+    Range 4(    1.091V  -      1.092V ):         0 (  0.00%)
+    Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
+    Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
+    Range 7(    1.094V  -      1.094V ):         0 (  0.00%)
+    Range 8(    1.094V  -      1.100V ):       688 (100.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.74MB/8151.16MB/3378.00MB)
+
+
+Begin Effective Instance Voltage Report Generation
+
+ Avg EIV:
+  Minimum, Average, Maximum Effective Instance Voltage: 1.098V, 1.099V, 1.100V
+    Range 1(    1.098V  -      1.098V ):        23 (  3.23%)
+    Range 2(    1.098V  -      1.098V ):        56 (  7.87%)
+    Range 3(    1.098V  -      1.098V ):       112 ( 15.73%)
+    Range 4(    1.098V  -      1.099V ):       210 ( 29.49%)
+    Range 5(    1.099V  -      1.099V ):       128 ( 17.98%)
+    Range 6(    1.099V  -      1.099V ):       115 ( 16.15%)
+    Range 7(    1.099V  -      1.100V ):        56 (  7.87%)
+    Range 8(    1.100V  -      1.100V ):        12 (  1.69%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_div.gif
+  GIF Limit plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_limit_div.gif
+  **** Note: Histogram and gif file are generated based on elapsed EIV results.
+Ended Effective Instance Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.87MB/8151.16MB/3378.00MB)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: -0.238mA, -0.144mA, -49.183uA
+  Total Current: -0.288mA
+    Range 1(  -0.238mA  -    -0.215mA ):         1 ( 50.00%)
+    Range 2(  -0.215mA  -    -0.191mA ):         0 (  0.00%)
+    Range 3(  -0.191mA  -    -0.167mA ):         0 (  0.00%)
+    Range 4(  -0.167mA  -    -0.144mA ):         0 (  0.00%)
+    Range 5(  -0.144mA  -    -0.120mA ):         0 (  0.00%)
+    Range 6(  -0.120mA  -   -96.467uA ):         0 (  0.00%)
+    Range 7( -96.467uA  -   -72.825uA ):         0 (  0.00%)
+    Range 8( -72.825uA  -   -49.178uA ):         1 ( 50.00%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=562.88MB/8151.16MB/3378.00MB)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 3.983uA, 0.129mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         3 (  0.17%)
+    Range 3(  10.000uA  -   100.000uA ):       201 ( 11.69%)
+    Range 4(   1.000uA  -    10.000uA ):       611 ( 35.52%)
+    Range 5(   0.100uA  -     1.000uA ):       273 ( 15.87%)
+    Range 6(  10.000nA  -     0.100uA ):       129 (  7.50%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):       503 ( 29.24%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.12MB/8151.16MB/3378.00MB)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 15.102uV, 1.153mV
+    Range 1(   1.009mV  -     1.153mV ):         1 (  0.06%)
+    Range 2(   0.865mV  -     1.009mV ):         2 (  0.12%)
+    Range 3(   0.721mV  -     0.865mV ):         2 (  0.12%)
+    Range 4(   0.577mV  -     0.721mV ):         9 (  0.52%)
+    Range 5(   0.432mV  -     0.577mV ):         1 (  0.06%)
+    Range 6(   0.288mV  -     0.432mV ):         3 (  0.17%)
+    Range 7(   0.144mV  -     0.288mV ):        12 (  0.70%)
+    Range 8(    0.000V  -     0.144mV ):      1690 ( 98.26%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.12MB/8151.16MB/3378.00MB)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.12MB/8151.16MB/3378.00MB)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.12MB/8151.16MB/3378.00MB)
+
+
+Begin Resistance of the Least Resistive Path Report Generation
+  Minimum, Average, Maximum Resistance of the Least Resistive Path: 12.873Ohm, 53.160Ohm, 94.671Ohm
+    Range 1(   84.446Ohm  -     94.681Ohm ):        54 (  7.58%)
+    Range 2(   74.222Ohm  -     84.446Ohm ):        94 ( 13.20%)
+    Range 3(   63.997Ohm  -     74.222Ohm ):        92 ( 12.92%)
+    Range 4(   53.772Ohm  -     63.997Ohm ):       120 ( 16.85%)
+    Range 5(   43.547Ohm  -     53.772Ohm ):       111 ( 15.59%)
+    Range 6(   33.322Ohm  -     43.547Ohm ):        77 ( 10.81%)
+    Range 7(   23.097Ohm  -     33.322Ohm ):        83 ( 11.66%)
+    Range 8(   12.871Ohm  -     23.097Ohm ):        81 ( 11.38%)
+  GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.16MB/8151.16MB/3378.00MB)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.16MB/8151.16MB/3378.00MB)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.16MB/8151.16MB/3378.00MB)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 0
+  # Weakly Connected Metal Segments: 0
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=563.16MB/8151.16MB/3378.00MB)
+
+Ended Report Generation: (cpu=0:00:09, real=0:00:10, mem(process/total/peak)=563.16MB/8151.15MB/3378.00MB)
+
+
+Rail Analysis Statistics:
+Warning messages:      0
+Error messages:        0
+
+Rail Analysis completed successfully.
+
+Finished Rail Analysis at 17:11:38 11/29/2026 (cpu=0:00:13, real=0:00:25, peak mem=3378.00MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:01:01, real=0:01:01, mem=3356.41MB)
+#@ End verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.static.tcl
+@voltus 2> exit
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Sun Nov 29 17:14:57 2026
+  Total CPU time:     0:01:17
+  Total real time:    0:04:20
+  Peak memory (main): 3378.00MB
+

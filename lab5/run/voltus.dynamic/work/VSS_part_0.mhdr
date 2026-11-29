@@ -1,0 +1,48 @@
+* The organization, structure, and layout of this file are copyrights and
+* confidential and proprietary trade secrets of Cadence Design Systems, Inc.,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc. This file and its information
+* may not be disclosed, sold, or otherwise transferred to any third party
+* without the express written consent of Cadence Design Systems, Inc. Export
+* of any or all of this file in violation of any statute or regulation is
+* strictly prohibited.
+* 
+
+FORMAT: 11.0
+PROJECT: none
+NET: VSS 
+CREATOR: QX
+
+CREATED: 2026-Nov-29 17:16:49 (2026-Nov-29 14:16:49 GMT)
+
+LAYOUT_XMIN: -20
+LAYOUT_YMIN: 12300
+LAYOUT_XMAX: 402440
+LAYOUT_YMAX: 387540
+
+NODES: 1582
+NODE_FILE: VSS_part_0.mnode
+RESISTORS: 1764
+INDUCTORS: 0
+
+LAYERS: 3
+LAYER: metal2 M 364 VSS_part_0.ml16
+LAYER: via1 V 244 VSS_part_0.ml17
+LAYER: metal1 M 1156 VSS_part_0.ml18
+
+CUT_LAYER: none
+GRID_CAP: true
+DIFF_CAP: false
+NUM_PINS: 0
+PINS: VSS_part_0.bmpin
+NUM_INSTANCE_TAPS: 712
+INSTANCES: VSS_part_0.bminst
+I_LOADS:
+NODE_MAP:
+RESISTOR_MAP:
+TILE_FILE: VSS_part_0.mtile
+OUTPUT_WLT: drawn
+LAYOUT_SCALE_FACTOR: 1
+TEMPERATURE: 25
+BINARY_INST: true
+MICRON_UNITS: 2000

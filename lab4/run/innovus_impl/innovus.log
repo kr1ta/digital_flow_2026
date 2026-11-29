@@ -7475,3 +7475,14 @@ DEF file './out/processing_unit.def.gz' is written, current time is Sun Nov 29 1
 @@file 50: gui_fit
 #@ End verbose source: /home/krita/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.impl.tcl
 @innovus 2> 
+--------------------------------------------------------------------------------
+Exiting Innovus on Sun Nov 29 14:15:39 2026
+  Total CPU time:     0:03:43
+  Total real time:    0:10:43
+  Peak memory (main): 2518.84MB
+
+
+*** Memory Usage v#2 (Current mem = 2989.055M, initial mem = 799.633M) ***
+*** Message Summary: 418 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:03:03, real=0:10:41, mem=2989.1M) ---
