@@ -23,6 +23,6 @@ create_delay_corner -name typ\
    -rc_corner typ
 create_constraint_mode -name func\
    -sdc_files\
-    [list /dev/null]
+    [list ${::IMEX::libVar}/mmmc/processing_unit.sdc]
 create_analysis_view -name typ -constraint_mode func -delay_corner typ
 set_analysis_view -setup [list typ] -hold [list typ]
