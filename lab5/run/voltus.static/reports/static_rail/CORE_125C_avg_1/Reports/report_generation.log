@@ -7,9 +7,9 @@ Begin Preparing Database for Report Generation
         ----- --------------------  ----------  ----------  ---------  ---------
         0     metal2                       366         364          0          2
         1     via1                           0         244          0          0
-        2     metal1                      1124        1065        698          0
+        2     metal1                      1169        1110        701          0
                                     ----------  ----------  ---------  ---------
-        3     Circuit total               1491        1673        698          2
+        3     Circuit total               1536        1718        701          2
 
     Net VDD:
         
@@ -19,9 +19,9 @@ Begin Preparing Database for Report Generation
         ----- --------------------  ----------  ----------  ---------  ---------
         0     metal2                       374         372          0          2
         1     via1                           0         248          0          0
-        2     metal1                      1160        1100        688          0
+        2     metal1                      1237        1177        703          0
                                     ----------  ----------  ---------  ---------
-        3     Circuit total               1535        1720        688          2
+        3     Circuit total               1612        1797        703          2
 Ended Preparing Database for Report Generation
 
 ************************************************************************************
@@ -30,18 +30,18 @@ Begin IR Drop (Linear) Report Generation
     Net VSS:
           Voltage: 0
           Threshold: 0.011
-          Minimum, Average, Maximum IR Drop: 0.000V, 0.455mV, 1.275mV
-            Range 1(   1.116mV  -     1.275mV ):        62 (  4.16%)
-            Range 2(   0.956mV  -     1.116mV ):        81 (  5.44%)
-            Range 3(   0.797mV  -     0.956mV ):       173 ( 11.61%)
-            Range 4(   0.638mV  -     0.797mV ):       282 ( 18.93%)
-            Range 5(   0.478mV  -     0.638mV ):       184 ( 12.35%)
-            Range 6(   0.319mV  -     0.478mV ):        62 (  4.16%)
-            Range 7(   0.159mV  -     0.319mV ):        26 (  1.74%)
-            Range 8(    0.000V  -     0.159mV ):       620 ( 41.61%)
+          Minimum, Average, Maximum IR Drop: 0.000V, 0.452mV, 1.477mV
+            Range 1(   1.292mV  -     1.477mV ):        26 (  1.69%)
+            Range 2(   1.107mV  -     1.292mV ):        59 (  3.84%)
+            Range 3(   0.923mV  -     1.107mV ):        65 (  4.23%)
+            Range 4(   0.738mV  -     0.923mV ):       198 ( 12.90%)
+            Range 5(   0.554mV  -     0.738mV ):       359 ( 23.39%)
+            Range 6(   0.369mV  -     0.554mV ):       176 ( 11.47%)
+            Range 7(   0.185mV  -     0.369mV ):        34 (  2.21%)
+            Range 8(    0.000V  -     0.185mV ):       618 ( 40.26%)
             Layer with maximum IR Drop:  metal1
-              metal2: 9.3432e-05 [0 - 9.3432e-05]
-              metal1: 0.0012749 [2.0187e-07 - 0.0012751]
+              metal2: 9.8971e-05 [0 - 9.8971e-05]
+              metal1: 0.0014764 [1.526e-07 - 0.0014766]
           IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_linear.gif
 
@@ -49,17 +49,17 @@ Begin IR Drop (Linear) Report Generation
           Voltage: 1.1
           Threshold: 1.089
           Minimum, Average, Maximum IR Drop: 1.099V, 1.100V, 1.100V
-            Range 1(    1.099V  -      1.099V ):        23 (  1.50%)
-            Range 2(    1.099V  -      1.099V ):        29 (  1.89%)
-            Range 3(    1.099V  -      1.099V ):       110 (  7.17%)
-            Range 4(    1.099V  -      1.099V ):       283 ( 18.45%)
-            Range 5(    1.099V  -      1.100V ):       225 ( 14.67%)
-            Range 6(    1.100V  -      1.100V ):       174 ( 11.34%)
-            Range 7(    1.100V  -      1.100V ):        56 (  3.65%)
-            Range 8(    1.100V  -      1.100V ):       634 ( 41.33%)
+            Range 1(    1.099V  -      1.099V ):        18 (  1.12%)
+            Range 2(    1.099V  -      1.099V ):         8 (  0.50%)
+            Range 3(    1.099V  -      1.099V ):       150 (  9.31%)
+            Range 4(    1.099V  -      1.099V ):       170 ( 10.55%)
+            Range 5(    1.099V  -      1.100V ):       350 ( 21.73%)
+            Range 6(    1.100V  -      1.100V ):       210 ( 13.04%)
+            Range 7(    1.100V  -      1.100V ):        72 (  4.47%)
+            Range 8(    1.100V  -      1.100V ):       633 ( 39.29%)
             Layer with maximum IR Drop:  metal1
-              metal2: 9.5844e-05 [1.0999 - 1.1]
-              metal1: 0.0011787 [1.0988 - 1.1]
+              metal2: 0.00010109 [1.0999 - 1.1]
+              metal1: 0.0012112 [1.0988 - 1.1]
           IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_linear.gif
 Ended IR Drop (Linear) Report Generation
@@ -70,7 +70,7 @@ Begin IR Drop (Limit) Report Generation
     Net VSS:
           Voltage: 0
           Threshold: 0.011
-          Minimum, Average, Maximum IR Drop: 0.000V, 0.455mV, 1.275mV
+          Minimum, Average, Maximum IR Drop: 0.000V, 0.452mV, 1.477mV
             Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
             Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
             Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
@@ -78,10 +78,10 @@ Begin IR Drop (Limit) Report Generation
             Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
             Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
             Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
-            Range 8(  -1.000uV  -     5.500mV ):      1490 (100.00%)
+            Range 8(  -1.000uV  -     5.500mV ):      1535 (100.00%)
             Layer with maximum IR Drop:  metal1
-              metal2: 9.3432e-05 [0 - 9.3432e-05]
-              metal1: 0.0012749 [2.0187e-07 - 0.0012751]
+              metal2: 9.8971e-05 [0 - 9.8971e-05]
+              metal1: 0.0014764 [1.526e-07 - 0.0014766]
           IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_limit.gif
 
@@ -96,10 +96,10 @@ Begin IR Drop (Limit) Report Generation
             Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
             Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
             Range 7(    1.094V  -      1.095V ):         0 (  0.00%)
-            Range 8(    1.095V  -      1.100V ):      1534 (100.00%)
+            Range 8(    1.095V  -      1.100V ):      1611 (100.00%)
             Layer with maximum IR Drop:  metal1
-              metal2: 9.5844e-05 [1.0999 - 1.1]
-              metal1: 0.0011787 [1.0988 - 1.1]
+              metal2: 0.00010109 [1.0999 - 1.1]
+              metal1: 0.0012112 [1.0988 - 1.1]
           IR Report: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_limit.gif
 Ended IR Drop (Limit) Report Generation
@@ -108,27 +108,27 @@ Ended IR Drop (Limit) Report Generation
 
 Begin Tap Current Report Generation
     Net VSS:
-          Minimum, Average, Maximum Tap Current: -2.785uA, -0.412uA, -41.627nA
-          Total Current: -0.287mA
+          Minimum, Average, Maximum Tap Current: -5.172uA, -0.412uA, -25.636nA
+          Total Current: -0.289mA
             Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
             Range 2(  -1.000mA  -  -100.000uA ):         0 (  0.00%)
             Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
-            Range 4( -10.000uA  -    -1.000uA ):        80 ( 11.46%)
-            Range 5(  -1.000uA  -  -100.000nA ):       507 ( 72.64%)
-            Range 6(-100.000nA  -   -10.000nA ):       111 ( 15.90%)
+            Range 4( -10.000uA  -    -1.000uA ):        86 ( 12.27%)
+            Range 5(  -1.000uA  -  -100.000nA ):       491 ( 70.04%)
+            Range 6(-100.000nA  -   -10.000nA ):       124 ( 17.69%)
             Range 7( -10.000nA  -    -1.000nA ):         0 (  0.00%)
             Range 8(  -1.000nA  -      0.000A ):         0 (  0.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/tc.gif
 
     Net VDD:
-          Minimum, Average, Maximum Tap Current: 41.627nA, 0.418uA, 2.785uA
-          Total Current: 0.287mA
+          Minimum, Average, Maximum Tap Current: 25.636nA, 0.411uA, 2.888uA
+          Total Current: 0.289mA
             Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
             Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
             Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
-            Range 4(   1.000uA  -    10.000uA ):        83 ( 12.06%)
-            Range 5( 100.000nA  -     1.000uA ):       495 ( 71.95%)
-            Range 6(  10.000nA  -   100.000nA ):       110 ( 15.99%)
+            Range 4(   1.000uA  -    10.000uA ):        86 ( 12.23%)
+            Range 5( 100.000nA  -     1.000uA ):       492 ( 69.99%)
+            Range 6(  10.000nA  -   100.000nA ):       125 ( 17.78%)
             Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
             Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/tc.gif
@@ -138,7 +138,7 @@ Ended Tap Current Report Generation
 
 Begin Instance Based IR Drop Report Generation
     Net VSS:
-          Minimum, Average, Maximum Instance Based IR Drop: 0.105mV, 0.744mV, 1.275mV
+          Minimum, Average, Maximum Instance Based IR Drop: 0.277mV, 0.735mV, 1.477mV
             Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
             Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
             Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
@@ -146,7 +146,7 @@ Begin Instance Based IR Drop Report Generation
             Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
             Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
             Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
-            Range 8(  -1.000uV  -     5.500mV ):       698 (100.00%)
+            Range 8(  -1.000uV  -     5.500mV ):       701 (100.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/iv.gif
 
     Net VDD:
@@ -158,7 +158,7 @@ Begin Instance Based IR Drop Report Generation
             Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
             Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
             Range 7(    1.094V  -      1.094V ):         0 (  0.00%)
-            Range 8(    1.094V  -      1.100V ):       688 (100.00%)
+            Range 8(    1.094V  -      1.100V ):       703 (100.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/iv.gif
 Ended Instance Based IR Drop Report Generation
 
@@ -170,15 +170,15 @@ Begin Effective Instance Voltage Report Generation
     Net VDD:
         
          Avg EIV:
-          Minimum, Average, Maximum Effective Instance Voltage: 1.098V, 1.099V, 1.100V
-            Range 1(    1.098V  -      1.098V ):        23 (  3.23%)
-            Range 2(    1.098V  -      1.098V ):        56 (  7.87%)
-            Range 3(    1.098V  -      1.098V ):       112 ( 15.73%)
-            Range 4(    1.098V  -      1.099V ):       210 ( 29.49%)
-            Range 5(    1.099V  -      1.099V ):       128 ( 17.98%)
-            Range 6(    1.099V  -      1.099V ):       115 ( 16.15%)
-            Range 7(    1.099V  -      1.100V ):        56 (  7.87%)
-            Range 8(    1.100V  -      1.100V ):        12 (  1.69%)
+          Minimum, Average, Maximum Effective Instance Voltage: 1.097V, 1.099V, 1.100V
+            Range 1(    1.097V  -      1.098V ):        11 (  1.52%)
+            Range 2(    1.098V  -      1.098V ):        21 (  2.91%)
+            Range 3(    1.098V  -      1.098V ):        54 (  7.48%)
+            Range 4(    1.098V  -      1.098V ):        84 ( 11.63%)
+            Range 5(    1.098V  -      1.099V ):       195 ( 27.01%)
+            Range 6(    1.099V  -      1.099V ):       202 ( 27.98%)
+            Range 7(    1.099V  -      1.099V ):       111 ( 15.37%)
+            Range 8(    1.099V  -      1.100V ):        44 (  6.09%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_div.gif
           GIF Limit plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_limit_div.gif
           **** Note: Histogram and gif file are generated based on elapsed EIV results.
@@ -188,29 +188,29 @@ Ended Effective Instance Voltage Report Generation
 
 Begin Voltage Source Current Report Generation
     Net VSS:
-          Minimum, Average, Maximum Voltage Source Current: 54.757uA, 0.144mA, 0.233mA
-          Total Current: 0.287mA
-            Range 1(   0.210mA  -     0.233mA ):         1 ( 50.00%)
+          Minimum, Average, Maximum Voltage Source Current: 56.640uA, 0.144mA, 0.232mA
+          Total Current: 0.289mA
+            Range 1(   0.210mA  -     0.232mA ):         1 ( 50.00%)
             Range 2(   0.188mA  -     0.210mA ):         0 (  0.00%)
             Range 3(   0.166mA  -     0.188mA ):         0 (  0.00%)
             Range 4(   0.144mA  -     0.166mA ):         0 (  0.00%)
-            Range 5(   0.121mA  -     0.144mA ):         0 (  0.00%)
-            Range 6(  99.245uA  -     0.121mA ):         0 (  0.00%)
-            Range 7(  77.001uA  -    99.245uA ):         0 (  0.00%)
-            Range 8(  54.751uA  -    77.001uA ):         1 ( 50.00%)
+            Range 5(   0.122mA  -     0.144mA ):         0 (  0.00%)
+            Range 6(   0.100mA  -     0.122mA ):         0 (  0.00%)
+            Range 7(  78.553uA  -     0.100mA ):         0 (  0.00%)
+            Range 8(  56.634uA  -    78.553uA ):         1 ( 50.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/vc.gif
 
     Net VDD:
-          Minimum, Average, Maximum Voltage Source Current: -0.238mA, -0.144mA, -49.183uA
-          Total Current: -0.288mA
-            Range 1(  -0.238mA  -    -0.215mA ):         1 ( 50.00%)
-            Range 2(  -0.215mA  -    -0.191mA ):         0 (  0.00%)
-            Range 3(  -0.191mA  -    -0.167mA ):         0 (  0.00%)
-            Range 4(  -0.167mA  -    -0.144mA ):         0 (  0.00%)
-            Range 5(  -0.144mA  -    -0.120mA ):         0 (  0.00%)
-            Range 6(  -0.120mA  -   -96.467uA ):         0 (  0.00%)
-            Range 7( -96.467uA  -   -72.825uA ):         0 (  0.00%)
-            Range 8( -72.825uA  -   -49.178uA ):         1 ( 50.00%)
+          Minimum, Average, Maximum Voltage Source Current: -0.238mA, -0.144mA, -51.092uA
+          Total Current: -0.289mA
+            Range 1(  -0.238mA  -    -0.214mA ):         1 ( 50.00%)
+            Range 2(  -0.214mA  -    -0.191mA ):         0 (  0.00%)
+            Range 3(  -0.191mA  -    -0.168mA ):         0 (  0.00%)
+            Range 4(  -0.168mA  -    -0.144mA ):         0 (  0.00%)
+            Range 5(  -0.144mA  -    -0.121mA ):         0 (  0.00%)
+            Range 6(  -0.121mA  -   -97.705uA ):         0 (  0.00%)
+            Range 7( -97.705uA  -   -74.399uA ):         0 (  0.00%)
+            Range 8( -74.399uA  -   -51.087uA ):         1 ( 50.00%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/vc.gif
 Ended Voltage Source Current Report Generation
 
@@ -218,27 +218,27 @@ Ended Voltage Source Current Report Generation
 
 Begin Resistor Current Report Generation
     Net VSS:
-          Minimum, Average, Maximum Resistor Current: 0.000A, 3.810uA, 0.117mA
+          Minimum, Average, Maximum Resistor Current: 0.000A, 3.839uA, 0.119mA
             Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
-            Range 2( 100.000uA  -     1.000mA ):         2 (  0.12%)
-            Range 3(  10.000uA  -   100.000uA ):       189 ( 11.30%)
-            Range 4(   1.000uA  -    10.000uA ):       664 ( 39.69%)
-            Range 5(   0.100uA  -     1.000uA ):       300 ( 17.93%)
-            Range 6(  10.000nA  -     0.100uA ):       390 ( 23.31%)
-            Range 7(   1.000nA  -    10.000nA ):       122 (  7.29%)
-            Range 8(    0.000A  -     1.000nA ):         6 (  0.36%)
+            Range 2( 100.000uA  -     1.000mA ):         3 (  0.17%)
+            Range 3(  10.000uA  -   100.000uA ):       171 (  9.95%)
+            Range 4(   1.000uA  -    10.000uA ):       715 ( 41.62%)
+            Range 5(   0.100uA  -     1.000uA ):       295 ( 17.17%)
+            Range 6(  10.000nA  -     0.100uA ):       406 ( 23.63%)
+            Range 7(   1.000nA  -    10.000nA ):       122 (  7.10%)
+            Range 8(    0.000A  -     1.000nA ):         6 (  0.35%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rc.gif
 
     Net VDD:
-          Minimum, Average, Maximum Resistor Current: 0.000A, 3.983uA, 0.129mA
+          Minimum, Average, Maximum Resistor Current: 0.000A, 3.814uA, 0.127mA
             Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
             Range 2( 100.000uA  -     1.000mA ):         3 (  0.17%)
-            Range 3(  10.000uA  -   100.000uA ):       201 ( 11.69%)
-            Range 4(   1.000uA  -    10.000uA ):       611 ( 35.52%)
-            Range 5(   0.100uA  -     1.000uA ):       273 ( 15.87%)
-            Range 6(  10.000nA  -     0.100uA ):       129 (  7.50%)
+            Range 3(  10.000uA  -   100.000uA ):       196 ( 10.91%)
+            Range 4(   1.000uA  -    10.000uA ):       643 ( 35.78%)
+            Range 5(   0.100uA  -     1.000uA ):       294 ( 16.36%)
+            Range 6(  10.000nA  -     0.100uA ):       140 (  7.79%)
             Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
-            Range 8(    0.000A  -     1.000nA ):       503 ( 29.24%)
+            Range 8(    0.000A  -     1.000nA ):       521 ( 28.99%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rc.gif
 Ended Resistor Current Report Generation
 
@@ -246,27 +246,27 @@ Ended Resistor Current Report Generation
 
 Begin Resistor Voltage Report Generation
     Net VSS:
-          Minimum, Average, Maximum Resistor Voltage: 0.000V, 18.691uV, 1.249mV
-            Range 1(   1.092mV  -     1.249mV ):         3 (  0.18%)
-            Range 2(   0.936mV  -     1.092mV ):         2 (  0.12%)
-            Range 3(   0.780mV  -     0.936mV ):         4 (  0.24%)
-            Range 4(   0.624mV  -     0.780mV ):         5 (  0.30%)
-            Range 5(   0.468mV  -     0.624mV ):         5 (  0.30%)
-            Range 6(   0.312mV  -     0.468mV ):        10 (  0.60%)
-            Range 7(   0.156mV  -     0.312mV ):         6 (  0.36%)
-            Range 8(    0.000V  -     0.156mV ):      1638 ( 97.91%)
+          Minimum, Average, Maximum Resistor Voltage: 0.000V, 18.654uV, 1.408mV
+            Range 1(   1.232mV  -     1.409mV ):         1 (  0.06%)
+            Range 2(   1.056mV  -     1.232mV ):         3 (  0.17%)
+            Range 3(   0.880mV  -     1.056mV ):         1 (  0.06%)
+            Range 4(   0.704mV  -     0.880mV ):         6 (  0.35%)
+            Range 5(   0.528mV  -     0.704mV ):         6 (  0.35%)
+            Range 6(   0.352mV  -     0.528mV ):         8 (  0.47%)
+            Range 7(   0.176mV  -     0.352mV ):        11 (  0.64%)
+            Range 8(    0.000V  -     0.176mV ):      1682 ( 97.90%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rv.gif
 
     Net VDD:
-          Minimum, Average, Maximum Resistor Voltage: 0.000V, 15.102uV, 1.153mV
-            Range 1(   1.009mV  -     1.153mV ):         1 (  0.06%)
-            Range 2(   0.865mV  -     1.009mV ):         2 (  0.12%)
-            Range 3(   0.721mV  -     0.865mV ):         2 (  0.12%)
-            Range 4(   0.577mV  -     0.721mV ):         9 (  0.52%)
-            Range 5(   0.432mV  -     0.577mV ):         1 (  0.06%)
-            Range 6(   0.288mV  -     0.432mV ):         3 (  0.17%)
-            Range 7(   0.144mV  -     0.288mV ):        12 (  0.70%)
-            Range 8(    0.000V  -     0.144mV ):      1690 ( 98.26%)
+          Minimum, Average, Maximum Resistor Voltage: 0.000V, 14.908uV, 1.179mV
+            Range 1(   1.032mV  -     1.179mV ):         1 (  0.06%)
+            Range 2(   0.884mV  -     1.032mV ):         0 (  0.00%)
+            Range 3(   0.737mV  -     0.884mV ):         6 (  0.33%)
+            Range 4(   0.589mV  -     0.737mV ):         4 (  0.22%)
+            Range 5(   0.442mV  -     0.589mV ):         6 (  0.33%)
+            Range 6(   0.295mV  -     0.442mV ):         0 (  0.00%)
+            Range 7(   0.147mV  -     0.295mV ):        12 (  0.67%)
+            Range 8(    0.000V  -     0.147mV ):      1768 ( 98.39%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rv.gif
 Ended Resistor Voltage Report Generation
 
@@ -294,27 +294,27 @@ Ended Power Gate Voltage Report Generation
 
 Begin Resistance of the Least Resistive Path Report Generation
     Net VSS:
-          Minimum, Average, Maximum Resistance of the Least Resistive Path: 26.372Ohm, 66.525Ohm, 108.170Ohm
-            Range 1(   97.945Ohm  -    108.181Ohm ):        54 (  7.58%)
-            Range 2(   87.721Ohm  -     97.945Ohm ):        93 ( 13.06%)
-            Range 3(   77.496Ohm  -     87.721Ohm ):        93 ( 13.06%)
-            Range 4(   67.271Ohm  -     77.496Ohm ):       116 ( 16.29%)
-            Range 5(   57.046Ohm  -     67.271Ohm ):       113 ( 15.87%)
-            Range 6(   46.821Ohm  -     57.046Ohm ):        78 ( 10.96%)
-            Range 7(   36.596Ohm  -     46.821Ohm ):        83 ( 11.66%)
-            Range 8(   26.369Ohm  -     36.596Ohm ):        82 ( 11.52%)
+          Minimum, Average, Maximum Resistance of the Least Resistive Path: 27.046Ohm, 68.165Ohm, 114.601Ohm
+            Range 1(  103.657Ohm  -    114.612Ohm ):        44 (  6.09%)
+            Range 2(   92.712Ohm  -    103.657Ohm ):        73 ( 10.11%)
+            Range 3(   81.768Ohm  -     92.712Ohm ):        98 ( 13.57%)
+            Range 4(   70.823Ohm  -     81.768Ohm ):       114 ( 15.79%)
+            Range 5(   59.879Ohm  -     70.823Ohm ):       121 ( 16.76%)
+            Range 6(   48.935Ohm  -     59.879Ohm ):       109 ( 15.10%)
+            Range 7(   37.990Ohm  -     48.935Ohm ):        80 ( 11.08%)
+            Range 8(   27.043Ohm  -     37.990Ohm ):        83 ( 11.50%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rlrp.gif
 
     Net VDD:
-          Minimum, Average, Maximum Resistance of the Least Resistive Path: 12.873Ohm, 53.160Ohm, 94.671Ohm
-            Range 1(   84.446Ohm  -     94.681Ohm ):        54 (  7.58%)
-            Range 2(   74.222Ohm  -     84.446Ohm ):        94 ( 13.20%)
-            Range 3(   63.997Ohm  -     74.222Ohm ):        92 ( 12.92%)
-            Range 4(   53.772Ohm  -     63.997Ohm ):       120 ( 16.85%)
-            Range 5(   43.547Ohm  -     53.772Ohm ):       111 ( 15.59%)
-            Range 6(   33.322Ohm  -     43.547Ohm ):        77 ( 10.81%)
-            Range 7(   23.097Ohm  -     33.322Ohm ):        83 ( 11.66%)
-            Range 8(   12.871Ohm  -     23.097Ohm ):        81 ( 11.38%)
+          Minimum, Average, Maximum Resistance of the Least Resistive Path: 13.722Ohm, 54.825Ohm, 101.277Ohm
+            Range 1(   90.332Ohm  -    101.287Ohm ):        43 (  5.96%)
+            Range 2(   79.388Ohm  -     90.332Ohm ):        74 ( 10.25%)
+            Range 3(   68.444Ohm  -     79.388Ohm ):        97 ( 13.43%)
+            Range 4(   57.499Ohm  -     68.444Ohm ):       114 ( 15.79%)
+            Range 5(   46.555Ohm  -     57.499Ohm ):       124 ( 17.17%)
+            Range 6(   35.611Ohm  -     46.555Ohm ):       108 ( 14.96%)
+            Range 7(   24.666Ohm  -     35.611Ohm ):        78 ( 10.80%)
+            Range 8(   13.721Ohm  -     24.666Ohm ):        84 ( 11.63%)
           GIF plot: /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rlrp.gif
 Ended Resistance of the Least Resistive Path Report Generation
 

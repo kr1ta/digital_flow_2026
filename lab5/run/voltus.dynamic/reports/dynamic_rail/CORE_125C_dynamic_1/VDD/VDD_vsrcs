@@ -1,2 +1,2 @@
-addvs VDD_LEFT 1315 r=0 l=0 c=0 volt- 1.1
-addvs VDD_RIGHT 1502 r=0 l=0 c=0 volt- 1.1
+addvs VDD_LEFT 1394 r=0 l=0 c=0 volt- 1.1
+addvs VDD_RIGHT 1581 r=0 l=0 c=0 volt- 1.1

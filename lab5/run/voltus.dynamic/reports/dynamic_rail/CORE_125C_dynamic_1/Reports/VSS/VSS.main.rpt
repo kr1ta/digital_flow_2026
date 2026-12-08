@@ -1,5 +1,5 @@
 POWER NET REPORT 
-Generated Date: Sun Nov 29 17:17:00 2026
+Generated Date: Tue Dec  8 10:47:45 2026
 Host Name: miet-cad-edu
 
 
@@ -14,17 +14,17 @@ Threshold: 0.011
 ==============================
 POWER-GRID VIEW
 ==============================
-Power-Grid Views Used: 24
+Power-Grid Views Used: 28
 
 
 ==============================
 POWER-GRID ATTRIBUTES
 ==============================
-Total Resistor Elements: 1764
+Total Resistor Elements: 1803
     Please refer to ../VSS/grid.gif for more details
-Top-level Resistor Elements:1764
+Top-level Resistor Elements:1803
 Cell Library Resistor Elements: 0
-Total Number of Current Taps: 712
+Total Number of Current Taps: 722
     Please refer to ../VSS/tc.gif for more details
 
 
@@ -32,12 +32,12 @@ Total Number of Current Taps: 712
 IR DROP ANALYSIS
 ==============================
 Layer based IR Drop Report: See Report
-Minimum, Average, Maximum IR drop: 0.000V 3.338mV 9.142mV
+Minimum, Average, Maximum IR drop: 0.000V 3.679mV 16.706mV
     Please refer to ../VSS/ir_linear.gif for more details
 Dynamic Worst Case Interval:200 (10.000ns) 
 Peak Dynamic Current Specified: 0.000A
 Peak Dynamic Current Loaded: 0.000A
-Number of Violations: 0
+Number of Violations: 52
     Please refer to ../VSS/ir_limit.gif for more details
 
 
@@ -75,11 +75,11 @@ Voltage Drop Across Package (vu): NA, NA, NA
 CAPACITANCE ANALYSIS
 ==============================
 Decap Optimization method: area  
-Total Coupling Capacitance: 3.183pF
+Total Coupling Capacitance: 3.243pF
     Please refer to ../VSS/dd.gif for more details
 Grid Coupling Capacitance: 1.149pF
 Gate Coupling Capacitance (internal): 0.000F
-Loading Coupling Capacitance: 2.034pF
+Loading Coupling Capacitance: 2.093pF
 Capacitance Offered by Placed Decaps: 0.000F
 Additional Capacitance Required: 0.000F
     Please refer to ../VSS/dr.gif for more details

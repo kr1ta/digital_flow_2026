@@ -4,15 +4,15 @@ Library path name:		/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/ou
 Library name:			techonly
 Hierarchical library:		NO
 User login:			krita
-Date:				2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date:				2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
 ToolIdentifier: 		VOLTUS
 Application version: 		Voltus Version: 23.10-p001_1 voltus_libGen Version 23.10-XP-2023-11-09.gilberth (11/09/2023 01:33:33)
 Number of cells in library:	135
 ==============================================================================
 
 Cell: AND2_X1             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -65,8 +65,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND2_X2             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -119,8 +119,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND2_X4             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -173,8 +173,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND3_X1             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -233,8 +233,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND3_X2             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -293,8 +293,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND3_X4             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -353,8 +353,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND4_X1             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -419,8 +419,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND4_X2             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -485,8 +485,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AND4_X4             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -551,8 +551,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: ANTENNA_X1          Type: STDCELL         Power Grid Views:  Early  3/3  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (1900, 14000)
 Real Bounding Box: (0, -850) - (1900, 14850)
 Origin: (0, 0)
@@ -592,8 +592,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI211_X1           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -658,8 +658,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI211_X2           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -724,8 +724,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI211_X4           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -790,8 +790,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI21_X1            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -850,8 +850,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI21_X2            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -910,8 +910,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI21_X4            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -970,8 +970,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI221_X1           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -1042,8 +1042,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI221_X2           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -1114,8 +1114,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI221_X4           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -1186,8 +1186,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI222_X1           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (15200, 14000)
 Real Bounding Box: (0, -850) - (15200, 14850)
 Origin: (0, 0)
@@ -1264,8 +1264,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI222_X2           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -1342,8 +1342,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI222_X4           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -1420,8 +1420,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI22_X1            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -1486,8 +1486,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI22_X2            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -1552,8 +1552,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: AOI22_X4            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -1618,8 +1618,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X1              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (5700, 14000)
 Real Bounding Box: (0, -850) - (5700, 14850)
 Origin: (0, 0)
@@ -1666,8 +1666,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X16             Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (47500, 14000)
 Real Bounding Box: (0, -850) - (47500, 14850)
 Origin: (0, 0)
@@ -1714,8 +1714,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X2              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -1762,8 +1762,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X32             Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (93100, 14000)
 Real Bounding Box: (0, -850) - (93100, 14850)
 Origin: (0, 0)
@@ -1810,8 +1810,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X4              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -1858,8 +1858,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: BUF_X8              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -1906,8 +1906,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKBUF_X1           Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (5700, 14000)
 Real Bounding Box: (0, -850) - (5700, 14850)
 Origin: (0, 0)
@@ -1954,8 +1954,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKBUF_X2           Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -2002,8 +2002,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKBUF_X3           Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -2050,8 +2050,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATETST_X1       Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (28500, 14000)
 Real Bounding Box: (0, -850) - (28500, 14850)
 Origin: (0, 0)
@@ -2110,8 +2110,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATETST_X2       Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (30400, 14000)
 Real Bounding Box: (0, -850) - (30400, 14850)
 Origin: (0, 0)
@@ -2170,8 +2170,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATETST_X4       Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (38000, 14000)
 Real Bounding Box: (0, -850) - (38000, 14850)
 Origin: (0, 0)
@@ -2230,8 +2230,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATETST_X8       Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (55100, 14000)
 Real Bounding Box: (0, -850) - (55100, 14850)
 Origin: (0, 0)
@@ -2290,8 +2290,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATE_X1          Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -2344,8 +2344,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATE_X2          Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -2398,8 +2398,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATE_X4          Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -2452,8 +2452,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: CLKGATE_X8          Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (49400, 14000)
 Real Bounding Box: (0, -850) - (49400, 14850)
 Origin: (0, 0)
@@ -2506,8 +2506,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFRS_X1            Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (45600, 14000)
 Real Bounding Box: (0, -850) - (45600, 14850)
 Origin: (0, 0)
@@ -2578,8 +2578,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFRS_X2            Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (49400, 14000)
 Real Bounding Box: (0, -850) - (49400, 14850)
 Origin: (0, 0)
@@ -2650,8 +2650,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFR_X1             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (38000, 14000)
 Real Bounding Box: (0, -850) - (38000, 14850)
 Origin: (0, 0)
@@ -2716,8 +2716,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFR_X2             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (41800, 14000)
 Real Bounding Box: (0, -850) - (41800, 14850)
 Origin: (0, 0)
@@ -2782,8 +2782,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFS_X1             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (38000, 14000)
 Real Bounding Box: (0, -850) - (38000, 14850)
 Origin: (0, 0)
@@ -2848,8 +2848,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFFS_X2             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (39900, 14000)
 Real Bounding Box: (0, -850) - (39900, 14850)
 Origin: (0, 0)
@@ -2914,8 +2914,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFF_X1              Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -2974,8 +2974,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DFF_X2              Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (36100, 14000)
 Real Bounding Box: (0, -850) - (36100, 14850)
 Origin: (0, 0)
@@ -3034,8 +3034,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DLH_X1              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (19000, 14000)
 Real Bounding Box: (0, -850) - (19000, 14850)
 Origin: (0, 0)
@@ -3088,8 +3088,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DLH_X2              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -3142,8 +3142,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DLL_X1              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (19000, 14000)
 Real Bounding Box: (0, -850) - (19000, 14850)
 Origin: (0, 0)
@@ -3196,8 +3196,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: DLL_X2              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -3250,8 +3250,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FA_X1               Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (30400, 14000)
 Real Bounding Box: (0, -850) - (30400, 14850)
 Origin: (0, 0)
@@ -3316,8 +3316,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X1         Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (1900, 14000)
 Real Bounding Box: (0, -850) - (1900, 14850)
 Origin: (0, 0)
@@ -3351,8 +3351,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X16        Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (30400, 14000)
 Real Bounding Box: (0, -850) - (30400, 14850)
 Origin: (0, 0)
@@ -3386,8 +3386,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X2         Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (1900, 14000)
 Real Bounding Box: (0, -850) - (1900, 14850)
 Origin: (0, 0)
@@ -3421,8 +3421,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X32        Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (60800, 14000)
 Real Bounding Box: (0, -850) - (60800, 14850)
 Origin: (0, 0)
@@ -3456,8 +3456,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X4         Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -3491,8 +3491,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: FILLCELL_X8         Type: FILLER CELL(NOLOGIC) Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (15200, 14000)
 Real Bounding Box: (0, -850) - (15200, 14850)
 Origin: (0, 0)
@@ -3526,8 +3526,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: HA_X1               Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (19000, 14000)
 Real Bounding Box: (0, -850) - (19000, 14850)
 Origin: (0, 0)
@@ -3586,8 +3586,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X1              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (3800, 14000)
 Real Bounding Box: (0, -850) - (3800, 14850)
 Origin: (0, 0)
@@ -3633,8 +3633,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X16             Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -3680,8 +3680,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X2              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (5700, 14000)
 Real Bounding Box: (0, -850) - (5700, 14850)
 Origin: (0, 0)
@@ -3727,8 +3727,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X32             Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (62700, 14000)
 Real Bounding Box: (0, -850) - (62700, 14850)
 Origin: (0, 0)
@@ -3774,8 +3774,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X4              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -3821,8 +3821,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: INV_X8              Type: STDCELL         Power Grid Views:  Early  4/4  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -3868,8 +3868,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: LOGIC0_X1           Type: STDCELL         Power Grid Views:  Early  3/3  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (3800, 14000)
 Real Bounding Box: (0, -850) - (3800, 14850)
 Origin: (0, 0)
@@ -3910,8 +3910,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: LOGIC1_X1           Type: STDCELL         Power Grid Views:  Early  3/3  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (3800, 14000)
 Real Bounding Box: (0, -850) - (3800, 14850)
 Origin: (0, 0)
@@ -3952,8 +3952,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: MUX2_X1             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -4012,8 +4012,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: MUX2_X2             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -4072,8 +4072,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND2_X1            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (5700, 14000)
 Real Bounding Box: (0, -850) - (5700, 14850)
 Origin: (0, 0)
@@ -4125,8 +4125,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND2_X2            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -4178,8 +4178,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND2_X4            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -4232,8 +4232,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND3_X1            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -4291,8 +4291,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND3_X2            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -4350,8 +4350,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND3_X4            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -4409,8 +4409,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND4_X1            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -4474,8 +4474,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND4_X2            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -4539,8 +4539,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NAND4_X4            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (34200, 14000)
 Real Bounding Box: (0, -850) - (34200, 14850)
 Origin: (0, 0)
@@ -4605,8 +4605,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR2_X1             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (5700, 14000)
 Real Bounding Box: (0, -850) - (5700, 14850)
 Origin: (0, 0)
@@ -4658,8 +4658,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR2_X2             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -4711,8 +4711,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR2_X4             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -4764,8 +4764,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR3_X1             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -4823,8 +4823,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR3_X2             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -4882,8 +4882,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR3_X4             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -4942,8 +4942,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR4_X1             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -5007,8 +5007,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR4_X2             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -5072,8 +5072,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: NOR4_X4             Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (34200, 14000)
 Real Bounding Box: (0, -850) - (34200, 14850)
 Origin: (0, 0)
@@ -5138,8 +5138,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI211_X1           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -5204,8 +5204,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI211_X2           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -5270,8 +5270,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI211_X4           Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -5336,8 +5336,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI21_X1            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -5396,8 +5396,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI21_X2            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -5456,8 +5456,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI21_X4            Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -5516,8 +5516,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI221_X1           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -5588,8 +5588,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI221_X2           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -5660,8 +5660,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI221_X4           Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -5732,8 +5732,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI222_X1           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (15200, 14000)
 Real Bounding Box: (0, -850) - (15200, 14850)
 Origin: (0, 0)
@@ -5810,8 +5810,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI222_X2           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -5888,8 +5888,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI222_X4           Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (26600, 14000)
 Real Bounding Box: (0, -850) - (26600, 14850)
 Origin: (0, 0)
@@ -5966,8 +5966,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI22_X1            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -6032,8 +6032,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI22_X2            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -6098,8 +6098,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI22_X4            Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (32300, 14000)
 Real Bounding Box: (0, -850) - (32300, 14850)
 Origin: (0, 0)
@@ -6164,8 +6164,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OAI33_X1            Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -6242,8 +6242,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR2_X1              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -6296,8 +6296,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR2_X2              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -6350,8 +6350,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR2_X4              Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -6404,8 +6404,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR3_X1              Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (9500, 14000)
 Real Bounding Box: (0, -850) - (9500, 14850)
 Origin: (0, 0)
@@ -6464,8 +6464,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR3_X2              Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -6524,8 +6524,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR3_X4              Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -6584,8 +6584,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR4_X1              Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -6650,8 +6650,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR4_X2              Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (13300, 14000)
 Real Bounding Box: (0, -850) - (13300, 14850)
 Origin: (0, 0)
@@ -6716,8 +6716,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: OR4_X4              Type: STDCELL         Power Grid Views:  Early  7/7  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -6782,8 +6782,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFRS_X1           Type: STDCELL         Power Grid Views:  Early  10/10  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (55100, 14000)
 Real Bounding Box: (0, -850) - (55100, 14850)
 Origin: (0, 0)
@@ -6866,8 +6866,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFRS_X2           Type: STDCELL         Power Grid Views:  Early  10/10  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (58900, 14000)
 Real Bounding Box: (0, -850) - (58900, 14850)
 Origin: (0, 0)
@@ -6950,8 +6950,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFR_X1            Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (47500, 14000)
 Real Bounding Box: (0, -850) - (47500, 14850)
 Origin: (0, 0)
@@ -7028,8 +7028,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFR_X2            Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (49400, 14000)
 Real Bounding Box: (0, -850) - (49400, 14850)
 Origin: (0, 0)
@@ -7106,8 +7106,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFS_X1            Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (47500, 14000)
 Real Bounding Box: (0, -850) - (47500, 14850)
 Origin: (0, 0)
@@ -7184,8 +7184,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFFS_X2            Type: STDCELL         Power Grid Views:  Early  9/9  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (51300, 14000)
 Real Bounding Box: (0, -850) - (51300, 14850)
 Origin: (0, 0)
@@ -7262,8 +7262,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFF_X1             Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (43700, 14000)
 Real Bounding Box: (0, -850) - (43700, 14850)
 Origin: (0, 0)
@@ -7334,8 +7334,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: SDFF_X2             Type: STDCELL         Power Grid Views:  Early  8/8  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (45600, 14000)
 Real Bounding Box: (0, -850) - (45600, 14850)
 Origin: (0, 0)
@@ -7406,8 +7406,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TAPCELL_X1          Type: STDCELL         Power Grid Views:  Early  2/2  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (1900, 14000)
 Real Bounding Box: (0, -850) - (1900, 14850)
 Origin: (0, 0)
@@ -7441,8 +7441,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TBUF_X1             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (15200, 14000)
 Real Bounding Box: (0, -850) - (15200, 14850)
 Origin: (0, 0)
@@ -7495,8 +7495,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TBUF_X16            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (49400, 14000)
 Real Bounding Box: (0, -850) - (49400, 14850)
 Origin: (0, 0)
@@ -7549,8 +7549,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TBUF_X2             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)
@@ -7603,8 +7603,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TBUF_X4             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (20900, 14000)
 Real Bounding Box: (0, -850) - (20900, 14850)
 Origin: (0, 0)
@@ -7657,8 +7657,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TBUF_X8             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (34200, 14000)
 Real Bounding Box: (0, -850) - (34200, 14850)
 Origin: (0, 0)
@@ -7711,8 +7711,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TINV_X1             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (7600, 14000)
 Real Bounding Box: (0, -850) - (7600, 14850)
 Origin: (0, 0)
@@ -7765,8 +7765,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: TLAT_X1             Type: STDCELL         Power Grid Views:  Early  6/6  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (24700, 14000)
 Real Bounding Box: (0, -850) - (24700, 14850)
 Origin: (0, 0)
@@ -7825,8 +7825,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: XNOR2_X1            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -7879,8 +7879,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: XNOR2_X2            Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (19000, 14000)
 Real Bounding Box: (0, -850) - (19000, 14850)
 Origin: (0, 0)
@@ -7933,8 +7933,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: XOR2_X1             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (11400, 14000)
 Real Bounding Box: (0, -850) - (11400, 14850)
 Origin: (0, 0)
@@ -7987,8 +7987,8 @@ PowerGrid Views
       TECH               0               1 / - (-)                                          metal1
 
 Cell: XOR2_X2             Type: STDCELL         Power Grid Views:  Early  5/5  EM  (-> Early)  IR  (-> Early)   Dynamic Tap Current views:  -/-   Power Gate Views:  -/- 
-Date Created: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
-Last Modified: 2026-Nov-29 15:30:08 (2026-Nov-29 12:30:08 GMT)
+Date Created: 2026-Dec-08 10:44:03 (2026-Dec-08 07:44:03 GMT)
+Last Modified: 2026-Dec-08 10:44:04 (2026-Dec-08 07:44:04 GMT)
 Bounding Box: (0, 0) - (17100, 14000)
 Real Bounding Box: (0, -850) - (17100, 14850)
 Origin: (0, 0)

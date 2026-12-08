@@ -1,137 +1,138 @@
-[11/29 15:29:44      0s] 
-[11/29 15:29:44      0s] Cadence Voltus(TM) IC Power Integrity Solution.
-[11/29 15:29:44      0s] Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
-[11/29 15:29:44      0s] 
-[11/29 15:29:44      0s] Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
-[11/29 15:29:44      0s] Options:	-stylus -log /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/logs/voltus_pgv.log -init /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl 
-[11/29 15:29:44      0s] Date:		Sun Nov 29 15:29:44 2026
-[11/29 15:29:44      0s] Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
-[11/29 15:29:44      0s] OS:		CentOS Linux 7 (Core)
-[11/29 15:29:44      0s] 
-[11/29 15:29:44      0s] License:
-[11/29 15:29:44      0s] 		[15:29:44.357323] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
-[11/29 15:29:44      0s] 
-[11/29 15:29:44      0s] 		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
-[11/29 15:29:44      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
-[11/29 15:29:46      3s] {{{ isCertus 0,  isCertusOrDistOptClient = 0, isInnovusCertusClient = 0}}}
-[11/29 15:30:01     33s] 
-[11/29 15:30:01     33s] 
-[11/29 15:30:02     34s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v23.10-p001_1 (64bit) 11/29/2023 19:09 (Linux 3.10.0-693.el7.x86_64)
-[11/29 15:30:05     36s] @(#)CDS: NanoRoute 23.10-p001_1 NR231114-2051/23_10-UB (database version 18.20.618) {superthreading v2.20}
-[11/29 15:30:05     36s] @(#)CDS: AAE 23.10-p001 (64bit) 11/29/2023 (Linux 3.10.0-693.el7.x86_64)
-[11/29 15:30:05     36s] @(#)CDS: CTE 23.10-p002_1 () Nov 19 2023 21:41:46 ( )
-[11/29 15:30:05     36s] @(#)CDS: SYNTECH 23.10-p001_1 () Nov 17 2023 11:21:41 ( )
-[11/29 15:30:05     36s] @(#)CDS: CPE v23.10-p002
-[11/29 15:30:05     36s] @(#)CDS: OA 22.61-p007 Wed Sep 27 19:40:10 2023
-[11/29 15:30:05     36s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
-[11/29 15:30:05     36s] @(#)CDS: RCDB 11.15.0
-[11/29 15:30:05     36s] @(#)CDS: STYLUS 23.10-d040_1 (07/14/2023 03:19 PDT)
-[11/29 15:30:05     36s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
-[11/29 15:30:05     36s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
-Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_10897_JHI9e2'.
-[11/29 15:30:05     36s] environment variable TMPDIR is '/tmp/ssv_tmpdir_10897_JHI9e2'.
-[11/29 15:30:06     38s] #@ Processing -execute option
-[11/29 15:30:06     38s] @voltus 1> 
-[11/29 15:30:06     38s] #@ Processing -files option
-[11/29 15:30:06     38s] Sourcing tcl/tk file '/home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl' ...
-[11/29 15:30:06     38s] @voltus 1> source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl
-[11/29 15:30:06     38s] #@ Begin verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl (pre)
-[11/29 15:30:06     38s] @file 1: # ============================================================
-[11/29 15:30:06     38s] @file 2: # Voltus 20.10 Common UI: technology-only PGV
-[11/29 15:30:06     38s] @file 3: # ============================================================
-[11/29 15:30:06     38s] @file 4: # Run make voltus.pgv from the project root.
-[11/29 15:30:06     38s] @file 5: # The Makefile exports the VOLTUS_* settings.
-[11/29 15:30:06     38s] @file 6:
-[11/29 15:30:06     38s] @file 7: # ============================================================
-[11/29 15:30:06     38s] @file 8: # Inputs
-[11/29 15:30:06     38s] @file 9: # ============================================================
-[11/29 15:30:06     38s] @file 10: set LEF_FILES [regexp -all -inline {\S+} $::env(VOLTUS_LEF_FILES)]
-[11/29 15:30:06     38s] @file 11:
-[11/29 15:30:06     38s] @file 12: set QRC_TECH_FILE $::env(VOLTUS_QRC_TECH_FILE)
-[11/29 15:30:06     38s] @file 13: set VOLTAGE $::env(VOLTUS_VOLTAGE)
-[11/29 15:30:06     38s] @file 14: set POWER_PIN $::env(VOLTUS_POWER_PIN)
-[11/29 15:30:06     38s] @file 15: set GROUND_PIN $::env(VOLTUS_GROUND_PIN)
-[11/29 15:30:06     38s] @file 16:
-[11/29 15:30:06     38s] @file 17: set PGV_DIR $::env(VOLTUS_PGV_DIR)
-[11/29 15:30:06     38s] @file 18: set REPORT_DIR $::env(VOLTUS_PGV_REPORT_DIR)
-[11/29 15:30:06     38s] @file 19:
-[11/29 15:30:06     38s] @file 20: file mkdir $PGV_DIR $REPORT_DIR
-[11/29 15:30:06     38s] @file 21:
-[11/29 15:30:06     38s] @file 22: # ============================================================
-[11/29 15:30:06     38s] @file 23: # Read the technology LEF before the cell LEFs
-[11/29 15:30:06     38s] @file 24: # ============================================================
-[11/29 15:30:06     38s] @@file 25: read_physical -lef $LEF_FILES
-[11/29 15:30:06     38s] 
-[11/29 15:30:06     38s] Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.tech.lef ...
-[11/29 15:30:06     38s] 
-[11/29 15:30:06     38s] Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef ...
-[11/29 15:30:06     38s] Set DBUPerIGU to M2 pitch 380.
-[11/29 15:30:06     38s] 
-[11/29 15:30:06     38s] ##  Check design process and node:  
-[11/29 15:30:06     38s] ##  Both design process and tech node are not set.
-[11/29 15:30:06     38s] 
-[11/29 15:30:06     38s] @file 26:
-[11/29 15:30:06     38s] @file 27: # ============================================================
-[11/29 15:30:06     38s] @file 28: # Configure the technology-only library
-[11/29 15:30:06     38s] @file 29: # ============================================================
-[11/29 15:30:06     38s] @file 30: set PGV_OPTIONS {}
-[11/29 15:30:06     38s] @file 31: if {$::env(VOLTUS_FILLER_CELLS) ne ""} {
-[11/29 15:30:06     38s] @file 32: lappend PGV_OPTIONS -filler_cells $::env(VOLTUS_FILLER_CELLS)
-[11/29 15:30:06     38s] @file 33: }
-[11/29 15:30:06     38s] @file 34: if {$::env(VOLTUS_DECAP_CELLS) ne ""} {...}
-[11/29 15:30:06     38s] @file 37: if {$::env(VOLTUS_LEF_LAYER_MAP) ne ""} {
-[11/29 15:30:06     38s] @file 38: lappend PGV_OPTIONS -lef_layer_map $::env(VOLTUS_LEF_LAYER_MAP)
-[11/29 15:30:06     38s] @file 39: }
-[11/29 15:30:06     38s] @file 40:
-[11/29 15:30:06     38s] @@file 41: set_pg_library_mode \
-[11/29 15:30:06     38s]     -cell_type techonly \
-[11/29 15:30:06     38s]     -power_pins [list $POWER_PIN $VOLTAGE] \
-[11/29 15:30:06     38s]     -ground_pins $GROUND_PIN \
-[11/29 15:30:06     38s]     -extraction_tech_file $QRC_TECH_FILE \
-[11/29 15:30:06     38s]     {*}$PGV_OPTIONS
-[11/29 15:30:06     38s] @file 47:
-[11/29 15:30:06     38s] @file 48: # ============================================================
-[11/29 15:30:06     38s] @file 49: # Generate the PGV library
-[11/29 15:30:06     38s] @file 50: # ============================================================
-[11/29 15:30:06     38s] @@file 51: write_pg_library -out_dir $PGV_DIR
-[11/29 15:30:12     39s] Started PGV Library Generator at 15:30:06 11/29/2026
-[11/29 15:30:12     39s] 
-[11/29 15:30:12     39s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
-[11/29 15:30:12     39s] 	Mode: TECH 
-[11/29 15:30:12     39s] 	Capacitance: area_cap 
-[11/29 15:30:12     39s] 	Current Distribution: estimation 
-[11/29 15:30:12     39s] 	Grid Port Definition: LEF 
-[11/29 15:30:12     39s] 	Grid Current Sinks: LEF pin 
-[11/29 15:30:12     39s] 	Power Gate: no
-[11/29 15:30:12     39s] 
-[11/29 15:30:12     39s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
-[11/29 15:30:12     39s] /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.tech.lef
-[11/29 15:30:12     39s] /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef
-[11/29 15:30:12     39s] 
-[11/29 15:30:12     39s] ** INFO:  (VOLTUS_LGEN-3606): 
-[11/29 15:30:12     39s] Power Grid View Generation Statistics:
-[11/29 15:30:12     39s]         # Total number of cells: 135 
-[11/29 15:30:12     39s]         # TECH view created: 135 (100%)
-[11/29 15:30:12     39s] Finished PGV Library Generator at 15:30:12 11/29/2026 (cpu=0:00:01, real=0:00:06)
-[11/29 15:30:12     44s] @file 52:
-[11/29 15:30:12     44s] @file 53: # ============================================================
-[11/29 15:30:12     44s] @file 54: # Check the generated library
-[11/29 15:30:12     44s] @file 55: # ============================================================
-[11/29 15:30:12     44s] @@file 56: check_pg_library \
-[11/29 15:30:12     44s]     -summary \
-[11/29 15:30:12     44s]     -report \
-[11/29 15:30:12     44s]     -out_dir $REPORT_DIR \
-[11/29 15:30:12     44s]     $PGV_DIR/techonly.cl
-[11/29 15:30:18     44s] Started PGV Library Generator at 15:30:11 11/29/2026
-[11/29 15:30:18     44s] Finished PGV Library Generator at 15:30:13 11/29/2026 (cpu=0:00:00, real=0:00:02)
-[11/29 15:30:23     50s] Started PGV Library Generator at 15:30:17 11/29/2026
-[11/29 15:30:23     50s] Finished PGV Library Generator at 15:30:18 11/29/2026 (cpu=0:00:00, real=0:00:01)
-[11/29 15:30:23     55s] #@ End verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl
-[11/29 15:30:26     58s] @voltus 2> exit
+[12/08 10:43:40      0s] 
+[12/08 10:43:40      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[12/08 10:43:40      0s] Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/08 10:43:40      0s] 
+[12/08 10:43:40      0s] Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
+[12/08 10:43:40      0s] Options:	-stylus -log /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/logs/voltus_pgv.log -init /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl 
+[12/08 10:43:40      0s] Date:		Tue Dec  8 10:43:40 2026
+[12/08 10:43:40      0s] Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+[12/08 10:43:40      0s] OS:		CentOS Linux 7 (Core)
+[12/08 10:43:40      0s] 
+[12/08 10:43:40      0s] License:
+[12/08 10:43:40      0s] 		[10:43:40.357219] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+[12/08 10:43:40      0s] 
+[12/08 10:43:40      0s] 		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+[12/08 10:43:40      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/08 10:43:40      0s] **WARN: (IMPSYT-1507):	The display is invalid and will start in no window mode
+[12/08 10:43:42      2s] {{{ isCertus 0,  isCertusOrDistOptClient = 0, isInnovusCertusClient = 0}}}
+[12/08 10:43:57     33s] 
+[12/08 10:43:57     33s] 
+[12/08 10:43:58     34s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v23.10-p001_1 (64bit) 11/29/2023 19:09 (Linux 3.10.0-693.el7.x86_64)
+[12/08 10:44:01     36s] @(#)CDS: NanoRoute 23.10-p001_1 NR231114-2051/23_10-UB (database version 18.20.618) {superthreading v2.20}
+[12/08 10:44:01     36s] @(#)CDS: AAE 23.10-p001 (64bit) 11/29/2023 (Linux 3.10.0-693.el7.x86_64)
+[12/08 10:44:01     36s] @(#)CDS: CTE 23.10-p002_1 () Nov 19 2023 21:41:46 ( )
+[12/08 10:44:01     36s] @(#)CDS: SYNTECH 23.10-p001_1 () Nov 17 2023 11:21:41 ( )
+[12/08 10:44:01     36s] @(#)CDS: CPE v23.10-p002
+[12/08 10:44:01     36s] @(#)CDS: OA 22.61-p007 Wed Sep 27 19:40:10 2023
+[12/08 10:44:01     36s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[12/08 10:44:01     36s] @(#)CDS: RCDB 11.15.0
+[12/08 10:44:01     36s] @(#)CDS: STYLUS 23.10-d040_1 (07/14/2023 03:19 PDT)
+[12/08 10:44:01     36s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+[12/08 10:44:01     36s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_8898_dwbnC0'.
+[12/08 10:44:01     36s] environment variable TMPDIR is '/tmp/ssv_tmpdir_8898_dwbnC0'.
+[12/08 10:44:02     37s] #@ Processing -execute option
+[12/08 10:44:02     37s] @voltus 1> 
+[12/08 10:44:02     37s] #@ Processing -files option
+[12/08 10:44:02     37s] Sourcing tcl/tk file '/home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl' ...
+[12/08 10:44:02     37s] @voltus 1> source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl
+[12/08 10:44:02     37s] #@ Begin verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl (pre)
+[12/08 10:44:02     37s] @file 1: # ============================================================
+[12/08 10:44:02     37s] @file 2: # Voltus 20.10 Common UI: technology-only PGV
+[12/08 10:44:02     37s] @file 3: # ============================================================
+[12/08 10:44:02     37s] @file 4: # Run make voltus.pgv from the project root.
+[12/08 10:44:02     37s] @file 5: # The Makefile exports the VOLTUS_* settings.
+[12/08 10:44:02     37s] @file 6:
+[12/08 10:44:02     37s] @file 7: # ============================================================
+[12/08 10:44:02     37s] @file 8: # Inputs
+[12/08 10:44:02     37s] @file 9: # ============================================================
+[12/08 10:44:02     37s] @file 10: set LEF_FILES [regexp -all -inline {\S+} $::env(VOLTUS_LEF_FILES)]
+[12/08 10:44:02     37s] @file 11:
+[12/08 10:44:02     37s] @file 12: set QRC_TECH_FILE $::env(VOLTUS_QRC_TECH_FILE)
+[12/08 10:44:02     37s] @file 13: set VOLTAGE $::env(VOLTUS_VOLTAGE)
+[12/08 10:44:02     37s] @file 14: set POWER_PIN $::env(VOLTUS_POWER_PIN)
+[12/08 10:44:02     37s] @file 15: set GROUND_PIN $::env(VOLTUS_GROUND_PIN)
+[12/08 10:44:02     37s] @file 16:
+[12/08 10:44:02     37s] @file 17: set PGV_DIR $::env(VOLTUS_PGV_DIR)
+[12/08 10:44:02     37s] @file 18: set REPORT_DIR $::env(VOLTUS_PGV_REPORT_DIR)
+[12/08 10:44:02     37s] @file 19:
+[12/08 10:44:02     37s] @file 20: file mkdir $PGV_DIR $REPORT_DIR
+[12/08 10:44:02     37s] @file 21:
+[12/08 10:44:02     37s] @file 22: # ============================================================
+[12/08 10:44:02     37s] @file 23: # Read the technology LEF before the cell LEFs
+[12/08 10:44:02     37s] @file 24: # ============================================================
+[12/08 10:44:02     37s] @@file 25: read_physical -lef $LEF_FILES
+[12/08 10:44:02     37s] 
+[12/08 10:44:02     37s] Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.tech.lef ...
+[12/08 10:44:02     37s] 
+[12/08 10:44:02     37s] Loading LEF file /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef ...
+[12/08 10:44:02     37s] Set DBUPerIGU to M2 pitch 380.
+[12/08 10:44:02     37s] 
+[12/08 10:44:02     37s] ##  Check design process and node:  
+[12/08 10:44:02     37s] ##  Both design process and tech node are not set.
+[12/08 10:44:02     37s] 
+[12/08 10:44:02     37s] @file 26:
+[12/08 10:44:02     37s] @file 27: # ============================================================
+[12/08 10:44:02     37s] @file 28: # Configure the technology-only library
+[12/08 10:44:02     37s] @file 29: # ============================================================
+[12/08 10:44:02     37s] @file 30: set PGV_OPTIONS {}
+[12/08 10:44:02     37s] @file 31: if {$::env(VOLTUS_FILLER_CELLS) ne ""} {
+[12/08 10:44:02     37s] @file 32: lappend PGV_OPTIONS -filler_cells $::env(VOLTUS_FILLER_CELLS)
+[12/08 10:44:02     37s] @file 33: }
+[12/08 10:44:02     37s] @file 34: if {$::env(VOLTUS_DECAP_CELLS) ne ""} {...}
+[12/08 10:44:02     37s] @file 37: if {$::env(VOLTUS_LEF_LAYER_MAP) ne ""} {
+[12/08 10:44:02     37s] @file 38: lappend PGV_OPTIONS -lef_layer_map $::env(VOLTUS_LEF_LAYER_MAP)
+[12/08 10:44:02     37s] @file 39: }
+[12/08 10:44:02     37s] @file 40:
+[12/08 10:44:02     37s] @@file 41: set_pg_library_mode \
+[12/08 10:44:02     37s]     -cell_type techonly \
+[12/08 10:44:02     37s]     -power_pins [list $POWER_PIN $VOLTAGE] \
+[12/08 10:44:02     37s]     -ground_pins $GROUND_PIN \
+[12/08 10:44:02     37s]     -extraction_tech_file $QRC_TECH_FILE \
+[12/08 10:44:02     37s]     {*}$PGV_OPTIONS
+[12/08 10:44:02     37s] @file 47:
+[12/08 10:44:02     37s] @file 48: # ============================================================
+[12/08 10:44:02     37s] @file 49: # Generate the PGV library
+[12/08 10:44:02     37s] @file 50: # ============================================================
+[12/08 10:44:02     37s] @@file 51: write_pg_library -out_dir $PGV_DIR
+[12/08 10:44:08     38s] Started PGV Library Generator at 10:44:02 12/08/2026
+[12/08 10:44:08     38s] 
+[12/08 10:44:08     38s] ** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+[12/08 10:44:08     38s] 	Mode: TECH 
+[12/08 10:44:08     38s] 	Capacitance: area_cap 
+[12/08 10:44:08     38s] 	Current Distribution: estimation 
+[12/08 10:44:08     38s] 	Grid Port Definition: LEF 
+[12/08 10:44:08     38s] 	Grid Current Sinks: LEF pin 
+[12/08 10:44:08     38s] 	Power Gate: no
+[12/08 10:44:08     38s] 
+[12/08 10:44:08     38s] ** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+[12/08 10:44:08     38s] /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.tech.lef
+[12/08 10:44:08     38s] /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef
+[12/08 10:44:08     38s] 
+[12/08 10:44:08     38s] ** INFO:  (VOLTUS_LGEN-3606): 
+[12/08 10:44:08     38s] Power Grid View Generation Statistics:
+[12/08 10:44:08     38s]         # Total number of cells: 135 
+[12/08 10:44:08     38s]         # TECH view created: 135 (100%)
+[12/08 10:44:08     38s] Finished PGV Library Generator at 10:44:08 12/08/2026 (cpu=0:00:01, real=0:00:06)
+[12/08 10:44:08     43s] @file 52:
+[12/08 10:44:08     43s] @file 53: # ============================================================
+[12/08 10:44:08     43s] @file 54: # Check the generated library
+[12/08 10:44:08     43s] @file 55: # ============================================================
+[12/08 10:44:08     43s] @@file 56: check_pg_library \
+[12/08 10:44:08     43s]     -summary \
+[12/08 10:44:08     43s]     -report \
+[12/08 10:44:08     43s]     -out_dir $REPORT_DIR \
+[12/08 10:44:08     43s]     $PGV_DIR/techonly.cl
+[12/08 10:44:13     43s] Started PGV Library Generator at 10:44:07 12/08/2026
+[12/08 10:44:13     43s] Finished PGV Library Generator at 10:44:08 12/08/2026 (cpu=0:00:00, real=0:00:01)
+[12/08 10:44:18     48s] Started PGV Library Generator at 10:44:11 12/08/2026
+[12/08 10:44:18     48s] Finished PGV Library Generator at 10:44:13 12/08/2026 (cpu=0:00:00, real=0:00:02)
+[12/08 10:44:18     53s] #@ End verbose source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.pgv.tcl
+[12/08 10:44:18     53s] @voltus 2> exit
 
-[11/29 15:30:55     59s] --------------------------------------------------------------------------------
-[11/29 15:30:55     59s] Exiting Voltus IC Power Integrity Solution on Sun Nov 29 15:30:55 2026
-[11/29 15:30:55     59s]   Total CPU time:     0:00:45
-[11/29 15:30:55     59s]   Total real time:    0:01:13
-[11/29 15:30:55     59s]   Peak memory (main): 1474.87MB
-[11/29 15:30:55     59s] 
+[12/08 10:44:29     53s] --------------------------------------------------------------------------------
+[12/08 10:44:29     53s] Exiting Voltus IC Power Integrity Solution on Tue Dec  8 10:44:29 2026
+[12/08 10:44:29     53s]   Total CPU time:     0:00:41
+[12/08 10:44:29     53s]   Total real time:    0:00:53
+[12/08 10:44:29     53s]   Peak memory (main): 1421.88MB
+[12/08 10:44:29     53s] 

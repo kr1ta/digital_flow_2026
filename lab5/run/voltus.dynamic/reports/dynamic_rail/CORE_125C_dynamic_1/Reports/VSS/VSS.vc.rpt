@@ -2,17 +2,17 @@ Voltage source current:
       Range  Source       Source        Location    Layer
       Index  Current      Name          (um)
       -----  --------     -------------------------------
-         1    2.2380e-03A   VSS_LEFT   8.14, 99.96  metal2
-         8    3.2773e-04A   VSS_RIGHT   193.07, 99.96  metal2
+         1    2.3244e-03A   VSS_LEFT   8.14, 99.96  metal2
+         8    3.6247e-04A   VSS_RIGHT   193.07, 99.96  metal2
 *
 * Data filtering results for voltage source current:
-  Minimum, Average, Maximum Voltage Source Current: 0.328mA, 1.283mA, 2.238mA
-  Total Current: 2.566mA
-    Range 1(   1.999mA  -     2.238mA ):         1 ( 50.00%)
-    Range 2(   1.760mA  -     1.999mA ):         0 (  0.00%)
-    Range 3(   1.522mA  -     1.760mA ):         0 (  0.00%)
-    Range 4(   1.283mA  -     1.522mA ):         0 (  0.00%)
-    Range 5(   1.044mA  -     1.283mA ):         0 (  0.00%)
-    Range 6(   0.805mA  -     1.044mA ):         0 (  0.00%)
-    Range 7(   0.567mA  -     0.805mA ):         0 (  0.00%)
-    Range 8(   0.328mA  -     0.567mA ):         1 ( 50.00%)
+  Minimum, Average, Maximum Voltage Source Current: 0.362mA, 1.343mA, 2.324mA
+  Total Current: 2.687mA
+    Range 1(   2.079mA  -     2.325mA ):         1 ( 50.00%)
+    Range 2(   1.834mA  -     2.079mA ):         0 (  0.00%)
+    Range 3(   1.589mA  -     1.834mA ):         0 (  0.00%)
+    Range 4(   1.343mA  -     1.589mA ):         0 (  0.00%)
+    Range 5(   1.098mA  -     1.343mA ):         0 (  0.00%)
+    Range 6(   0.853mA  -     1.098mA ):         0 (  0.00%)
+    Range 7(   0.608mA  -     0.853mA ):         0 (  0.00%)
+    Range 8(   0.362mA  -     0.608mA ):         1 ( 50.00%)

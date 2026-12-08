@@ -1,8 +1,8 @@
 *----------------------------------------------------------------------------------------
-*	Innovus 23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
+*	Innovus 21.14-s109_1 (64bit) 06/29/2022 09:53 (Linux 3.10.0-693.el7.x86_64)
 *	
 *
-* 	Date & Time:	2026-Nov-29 15:27:17 (2026-Nov-29 12:27:17 GMT)
+* 	Date & Time:	2026-Dec-08 10:41:38 (2026-Dec-08 07:41:38 GMT)
 *
 *----------------------------------------------------------------------------------------
 *
@@ -12,7 +12,7 @@
 *	        typ: /home/krita/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lib/NangateOpenCellLibrary_typical.lib
 *
 *	Power Domain used: 
-*              Rail:        VDD      Voltage:        1.2 
+*              Rail:        VDD      Voltage:        1.1 
 *
 *       Power View : typ
 *
@@ -43,39 +43,39 @@
 
 Total Power 
 -----------------------------------------------------------------------------------------
-Total Internal Power:        0.16313045 	   55.1230%
-Total Switching Power:       0.10454048 	   35.3250%
-Total Leakage Power:         0.02826830 	    9.5521%
-Total Power:                 0.29593923 
+Total Internal Power:        0.16251283 	   58.3778%
+Total Switching Power:       0.08736749 	   31.3841%
+Total Leakage Power:         0.02850087 	   10.2381%
+Total Power:                 0.27838120 
 -----------------------------------------------------------------------------------------
 
 
 Group                           Internal   Switching     Leakage       Total  Percentage 
                                 Power      Power         Power         Power  (%)        
 -----------------------------------------------------------------------------------------
-Sequential                       0.02822    0.001201    0.002571       0.032       10.81 
+Sequential                       0.02925    0.001103     0.00257     0.03292       11.83 
 Macro                                  0           0           0           0           0 
 IO                                     0           0           0           0           0 
-Combinational                     0.1349      0.1033      0.0257      0.2639       89.19 
+Combinational                     0.1333     0.08626     0.02593      0.2455       88.17 
 Clock (Combinational)                  0           0           0           0           0 
 Clock (Sequential)                     0           0           0           0           0 
 -----------------------------------------------------------------------------------------
-Total                             0.1631      0.1045     0.02827      0.2959         100 
+Total                             0.1625     0.08737      0.0285      0.2784         100 
 -----------------------------------------------------------------------------------------
 
 
 Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
                                 Power      Power         Power         Power  (%)        
 -----------------------------------------------------------------------------------------
-VDD                       1.2     0.1631      0.1045     0.02827      0.2959         100 
+VDD                       1.1     0.1625     0.08737      0.0285      0.2784         100 
 
 
 -----------------------------------------------------------------------------------------
 *	Power Distribution Summary: 
-*                Highest Average Power:     mul_30_55_g6159__7482 (FA_X1):         0.002392 
+*                Highest Average Power:     mul_30_55_g6181__5526 (FA_X1):         0.002193 
 *                Highest Leakage Power:              valid_ff_reg (DFF_X1):        7.882e-05 
-*          Total Cap:      3.22196e-12 F
-*          Total instances in design:   707
+*          Total Cap:      3.27982e-12 F
+*          Total instances in design:   720
 *          Total instances in design with no power:     0
 *          Total instances in design with no activity:     0
 *          Total Fillers and Decap:     0

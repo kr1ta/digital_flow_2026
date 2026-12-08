@@ -1,7 +1,7 @@
 #######################################################
 #                                                     
 #  Voltus IC Power Integrity Solution Command Logging File                     
-#  Created on Sun Nov 29 17:11:01 2026                
+#  Created on Tue Dec  8 10:45:13 2026                
 #                                                     
 #######################################################
 
@@ -32,7 +32,6 @@ set POWER_DIR $::env(VOLTUS_STATIC_POWER_DIR)
 set RAIL_DIR $::env(VOLTUS_STATIC_RAIL_DIR)
 if {$ANALYSIS_VIEW eq "" || $RC_CORNER eq ""} {...}
 file mkdir $POWER_DIR $RAIL_DIR
-namespace eval ::gpsPrivate {}
 read_db -physical_data $DESIGN_DB
 read_spef \
     -rc_corner $RC_CORNER \

@@ -14,7 +14,7 @@ extraction_config {
     eqpotential_region_length: "0"
     gray_data: "NONE"
   }
-  layout_file_md5: "7211817810366591596199101179624368109"
+  layout_file_md5: "104621742451671163732522352532438191158101"
   extracted_nets_md5: "246791408522920722269326355163748624057"
   library_name: "/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/out/pgv/tech_pgv/techonly.cl"
   cell_ignore_md5: "1707713219115183668918432778610111915216"

@@ -1,1 +1,0 @@
-/home/krita/Desktop/digital_flow_2026/lab5/data/processing_unit/processing_unit.sdc

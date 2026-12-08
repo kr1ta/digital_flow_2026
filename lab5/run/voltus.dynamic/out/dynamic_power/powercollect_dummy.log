@@ -1,4 +1,4 @@
-cmd: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_power -logfile /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.log -cmdlog /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.cmdlog /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_8027.cmd -x 0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8AA3BE93C31D479C4AF39D97620D464DFBB35E50A3CA464D19878BB6260C94F82A669F4617F897285E827EC27248E7FDCA225F37B3D927ED1B367EA6A3482649FA60BF332209473EFAC7DF62D3C8F66DF983AFD3D35897FC7AB34D12B338F7CD5AF21D1693396279EA46DBE2E67C929D5880C70CBF83B10B0A049864E50FB71B0E02AE131319F3DD3F679F17761D52A81A83DDD3C50FB10B0A83DED3C50FB10B0C331DEF8633F7BBC00005F76
+cmd: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_power -logfile /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.log -cmdlog /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.cmdlog /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_13000.cmd -x 0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8AA3BE93C31D479C4AF39D97620D464DFBB35E50A3CA464D19878BB6260C94F82A669F4617F897285E827EC27248E7FDCA225F37B3D927ED1B367EA6A3482649FA60BF332209473EFAC7DF62D3C8F66DF983AFD3D35897FC7AB34D12B338F7CD5AB3D9C6E7E982080BD31E56F35CC2589AE1DDF0950FB21B0A83D45FCF83B10B0A049864E50FB71B0E02AE131319F3DD3F679F17761D52A81A83DDD3C50FB10B0A83DED3C50FB10B0C32A5B34E6F37BA70000632E
 ---------------------------------------------------------------------------------------------
 Voltus Power Analysis - Power Calculator - Version v23.10-p002_1 64-bit (11/19/2023 21:54:33)
 ---------------------------------------------------------------------------------------------
@@ -8,7 +8,7 @@ Copyright 2007, Cadence Design Systems, Inc.
 Hardware/Operating System information:
   Username                 = "krita"
   Hostname                 = "miet-cad-edu"
-  Main Process Id          = 9454
+  Main Process Id          = 13874
   Working directory        = /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic
   Number of processors     = 32
   Open Access Version      = <No Open Access Version>
@@ -17,7 +17,7 @@ Hardware/Operating System information:
                              [CentOS Linux release 7.9.2009 (Core)]
   Memory page size         = 4,096 bytes
   Total physical RAM       = 135,200,280,576 bytes
-  Available RAM            = 24,182,349,824 bytes
+  Available RAM            = 35,983,769,600 bytes
   Available shared mem     = 0 bytes
   Buffer space used        = 0 bytes
   Total swap space         = 0 bytes
@@ -31,9 +31,9 @@ Arguments:
  "/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.log"
  "-cmdlog"
  "/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.cmdlog"
- "/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_8027.cmd"
+ "/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_13000.cmd"
  "-x"
- "0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8AA3BE93C31D479C4AF39D97620D464DFBB35E50A3CA464D19878BB6260C94F82A669F4617F897285E827EC27248E7FDCA225F37B3D927ED1B367EA6A3482649FA60BF332209473EFAC7DF62D3C8F66DF983AFD3D35897FC7AB34D12B338F7CD5AF21D1693396279EA46DBE2E67C929D5880C70CBF83B10B0A049864E50FB71B0E02AE131319F3DD3F679F17761D52A81A83DDD3C50FB10B0A83DED3C50FB10B0C331DEF8633F7BBC00005F76"
+ "0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8AA3BE93C31D479C4AF39D97620D464DFBB35E50A3CA464D19878BB6260C94F82A669F4617F897285E827EC27248E7FDCA225F37B3D927ED1B367EA6A3482649FA60BF332209473EFAC7DF62D3C8F66DF983AFD3D35897FC7AB34D12B338F7CD5AB3D9C6E7E982080BD31E56F35CC2589AE1DDF0950FB21B0A83D45FCF83B10B0A049864E50FB71B0E02AE131319F3DD3F679F17761D52A81A83DDD3C50FB10B0A83DED3C50FB10B0C32A5B34E6F37BA70000632E"
 
 Executing: set_message -limit 20 
 Executing: sxclDesign design /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power
@@ -43,8 +43,8 @@ Executing: design calLef /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.d
 Executing: design calDef voltus_dummy.def
 Executing: sxclPowerMeter ChipPwr design
 Executing: create_result_json -dir {/home/krita/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power}
-Finished Power Analysis at 17:16:36 11/29/2026 (cpu=0:00:00, real=0:00:01, peak mem=2335.38MB)
-Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:49, real=0:00:38, mem=2335.38MB)
+Finished Power Analysis at 10:47:20 12/08/2026 (cpu=0:00:00, real=0:00:01, peak mem=2332.29MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:49, real=0:00:40, mem=2332.29MB)
 
 
 ~~~~~~~~~~~~~~~~~~~~ Process Information ~~~~~~~~~~~~~~~~~~~~
@@ -53,10 +53,10 @@ Process Info :
   System time        = 0 seconds
   Children user time = 0 seconds
   Children sys time  = 0 seconds
-  Virtual mem. size  = 523,743,232 bytes
+  Virtual mem. size  = 523,747,328 bytes
   Total alloc size   = 0 bytes
   In use alloc size  = 0 bytes
-  Page fault w/o IO  = 13,687
+  Page fault w/o IO  = 13,686
   Page fault w/  IO  = 0
   No. of swaps       = 0
   Page size          = 4,096 bytes

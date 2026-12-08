@@ -1,17 +1,17 @@
 #######################################################
 #                                                     
 #  Innovus Command Logging File                     
-#  Created on Sun Nov 29 15:27:02 2026                
+#  Created on Tue Dec  8 10:41:30 2026                
 #                                                     
 #######################################################
 
-#@(#)CDS: Innovus v23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
-#@(#)CDS: NanoRoute 23.10-p003_1 NR240109-1512/23_10-UB (database version 18.20.618) {superthreading v2.20}
-#@(#)CDS: AAE 23.10-p002 (64bit) 02/01/2024 (Linux 3.10.0-693.el7.x86_64)
-#@(#)CDS: CTE 23.10-p003_1 () Dec  5 2023 19:42:23 ( )
-#@(#)CDS: SYNTECH 23.10-p002_1 () Nov 29 2023 02:17:21 ( )
-#@(#)CDS: CPE v23.10-p004
-#@(#)CDS: IQuantus/TQuantus 22.1.1-s215 (64bit) Mon Nov 20 10:05:08 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: Innovus v21.14-s109_1 (64bit) 06/29/2022 09:53 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.14-s109_1 NR220628-1629/21_14-UB (database version 18.20.582) {superthreading v2.17}
+#@(#)CDS: AAE 21.14-s031 (64bit) 06/29/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.14-s031_1 () Jun 22 2022 10:32:17 ( )
+#@(#)CDS: SYNTECH 21.14-s014_1 () May 29 2022 20:47:50 ( )
+#@(#)CDS: CPE v21.14-s062
+#@(#)CDS: IQuantus/TQuantus 21.1.1-w001 (64bit) Wed Jun 1 22:42:35 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
 
 #@ source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.impl.tcl
 #@ Begin verbose source (pre): source /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.impl.tcl
@@ -34,31 +34,7 @@ proc user_clock_tree_synthesis {args} \
     # ------------------
 
     # NDR for clock routing
-    create_route_rule -name CTS_2W2S -width_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"  -spacing_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"
-    create_route_type -name CTS_RULE   -bottom_preferred_layer $::env(BOT_CTS_LAYER_num) -top_preferred_layer $::env(TOP_CTS_LAYER_num) -route_rule CTS_2W2S
-
-    # Use specified route rules for clock nets
-    set_db cts_route_type_leaf   CTS_RULE
-    set_db cts_route_type_trunk  CTS_RULE
-    set_db cts_route_type_top    CTS_RULE
-
-    create_clock_tree_spec -out_file ccopt_default.spec
-    source ccopt_default.spec
-    clock_opt_design
-    # ccopt_design
-    # ------------------
-    # reports
-    # ------------------
-    time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE}
-    time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
-
-    user_reports
-
-    # write db
-    write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
-
-}
-proc user_write_lef {top_layer} \
+    create_route_rule -name CTS_2W2S -width_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"  -spacing_multiplier "$::env(TOP_proc user_write_lef {top_layer} \
 {
     write_lef_abstract -stripe_pins -top_layer $top_layer -no_cut_obs ./out/[get_db current_design .name].lef
 }
@@ -154,19 +130,6 @@ proc user_read_floorplan {} {
     read_floorplan $fp_file
 
     # ÃÃ®Ã¯Ã¨Ã°Ã³Ã¥Ã¬ Ã¨Ã±ÃµÃ®Ã¤Ã­Ã»Ã© .fp Ã¨ Ã¥Ã£Ã® .spr (Ã¥Ã±Ã«Ã¨ Ã¥Ã±Ã²Ã¼) Ã¢ ./in
-    if {![file exists ./in]} {
-        file mkdir ./in
-    }
-
-    file copy -force $fp_file ./in
-    puts "INFO: copied floorplan  -> ./in/[file tail $fp_file]"
-
-    set spr_file "${fp_file}.spr"
-    if {[file exists $spr_file]} {
-        file copy -force $spr_file ./in
-        puts "INFO: copied floorplan  -> ./in/[file tail $spr_file]"
-    }
-}
 proc user_preplace {args} \
 {
 
@@ -339,31 +302,7 @@ proc user_clock_tree_synthesis {args} \
     # ------------------
 
     # NDR for clock routing
-    create_route_rule -name CTS_2W2S -width_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"  -spacing_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"
-    create_route_type -name CTS_RULE   -bottom_preferred_layer $::env(BOT_CTS_LAYER_num) -top_preferred_layer $::env(TOP_CTS_LAYER_num) -route_rule CTS_2W2S
-
-    # Use specified route rules for clock nets
-    set_db cts_route_type_leaf   CTS_RULE
-    set_db cts_route_type_trunk  CTS_RULE
-    set_db cts_route_type_top    CTS_RULE
-
-    create_clock_tree_spec -out_file ccopt_default.spec
-    source ccopt_default.spec
-    clock_opt_design
-    # ccopt_design
-    # ------------------
-    # reports
-    # ------------------
-    time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE}
-    time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
-
-    user_reports
-
-    # write db
-    write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
-
-}
-proc user_write_lef {top_layer} \
+    create_route_rule -name CTS_2W2S -width_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"  -spacing_multiplier "$::env(TOP_proc user_write_lef {top_layer} \
 {
     write_lef_abstract -stripe_pins -top_layer $top_layer -no_cut_obs ./out/[get_db current_design .name].lef
 }
@@ -459,19 +398,6 @@ proc user_read_floorplan {} {
     read_floorplan $fp_file
 
     # ÃÃ®Ã¯Ã¨Ã°Ã³Ã¥Ã¬ Ã¨Ã±ÃµÃ®Ã¤Ã­Ã»Ã© .fp Ã¨ Ã¥Ã£Ã® .spr (Ã¥Ã±Ã«Ã¨ Ã¥Ã±Ã²Ã¼) Ã¢ ./in
-    if {![file exists ./in]} {
-        file mkdir ./in
-    }
-
-    file copy -force $fp_file ./in
-    puts "INFO: copied floorplan  -> ./in/[file tail $fp_file]"
-
-    set spr_file "${fp_file}.spr"
-    if {[file exists $spr_file]} {
-        file copy -force $spr_file ./in
-        puts "INFO: copied floorplan  -> ./in/[file tail $spr_file]"
-    }
-}
 proc user_preplace {args} \
 {
 
@@ -693,25 +619,6 @@ gui_fit
 user_preplace
 user_place
 user_clock_tree_synthesis
-#@ Begin verbose source ccopt_default.spec (pre)
-if { [get_db clock_trees] != {} } {...}
-namespace eval ::ccopt {}
-namespace eval ::ccopt::ilm {}
-set ::ccopt::ilm::ccoptSpecRestoreData {}
-if { [catch {ccopt_check_and_flatten_ilms_no_restore}] } {...}
-set ::ccopt::ilm::ccoptSpecRestoreData $::ccopt::ilm::ccoptRestoreILMState
-set_db port:clk .cts_is_sdc_clock_root true
-create_clock_tree -name clk -source clk -no_skew_group
-set_db port:clk .cts_clock_period 10
-set_db cts_timing_connectivity_info {}
-create_skew_group -name clk/func -sources clk -auto_sinks
-set_db skew_group:clk/func .cts_skew_group_include_source_latency true
-set_db skew_group:clk/func .cts_skew_group_created_from_clock clk
-set_db skew_group:clk/func .cts_skew_group_created_from_constraint_modes {func  }
-set_db skew_group:clk/func .cts_skew_group_created_from_delay_corners typ
-check_clock_tree_convergence
-if { [get_db ccopt_auto_design_state_for_ilms] == 0 } {...}
-#@ End verbose source ccopt_default.spec
 user_route
 user_extract_rc
 user_write_def
@@ -719,3 +626,4 @@ user_write_spef
 gui_show
 gui_fit
 #@ End verbose source: /home/krita/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.impl.tcl
+exit

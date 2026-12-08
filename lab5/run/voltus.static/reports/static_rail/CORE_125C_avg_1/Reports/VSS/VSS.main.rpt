@@ -1,5 +1,5 @@
 POWER NET REPORT 
-Generated Date: Sun Nov 29 17:11:33 2026
+Generated Date: Tue Dec  8 10:45:47 2026
 Host Name: miet-cad-edu
 
 
@@ -14,17 +14,17 @@ Threshold: 0.011
 ==============================
 POWER-GRID VIEW
 ==============================
-Power-Grid Views Used: 24
+Power-Grid Views Used: 28
 
 
 ==============================
 POWER-GRID ATTRIBUTES
 ==============================
-Total Resistor Elements: 1673
+Total Resistor Elements: 1718
     Please refer to ../VSS/grid.gif for more details
-Top-level Resistor Elements:1673
+Top-level Resistor Elements:1718
 Cell Library Resistor Elements: 0
-Total Number of Current Taps: 712
+Total Number of Current Taps: 722
     Please refer to ../VSS/tc.gif for more details
 
 
@@ -32,18 +32,18 @@ Total Number of Current Taps: 712
 IR DROP ANALYSIS
 ==============================
 Layer based IR Drop Report: See Report
-Minimum, Average, Maximum IR drop: 0.000V 0.455mV 1.275mV
+Minimum, Average, Maximum IR drop: 0.000V 0.452mV 1.477mV
     Please refer to ../VSS/ir_linear.gif for more details
-Total Static Current Loaded: 0.00028746832686010748A
+Total Static Current Loaded: 0.00028858337464043871A
 Number of Violations: 0
     Please refer to ../VSS/ir_limit.gif for more details
-Minimum, Average, Maximum Vsrc Current: 5.4756616009399295e-05A, 0.00014373416343005374A, 0.00023271171085070819A
+Minimum, Average, Maximum Vsrc Current: 5.6639684771653265e-05A, 0.00014429168732021935A, 0.00023194368986878544A
 
 
 ==============================
 EFFECTIVE RESISTANCE ANALYSIS
 ==============================
-Minimum, Average, Maximum Reff: 26.3716164, 66.524687362520879, 108.170326
+Minimum, Average, Maximum Reff: 27.0460281, 68.16497591657982, 114.600899
 
 
 ==============================

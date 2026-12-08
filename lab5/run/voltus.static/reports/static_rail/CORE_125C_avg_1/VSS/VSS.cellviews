@@ -1,5 +1,6 @@
 AND2_X1 port
 AND2_X2 port
+AND3_X1 port
 AOI21_X1 port
 AOI221_X1 port
 AOI222_X1 port
@@ -10,8 +11,11 @@ FA_X1 port
 INV_X1 port
 NAND2_X1 port
 NAND3_X1 port
+NAND4_X1 port
 NOR2_X1 port
 NOR2_X2 port
+NOR3_X1 port
+OAI211_X1 port
 OAI21_X1 port
 OAI21_X2 port
 OAI221_X1 port

@@ -1,31 +1,31 @@
 
 
 
-Started Power Analysis at 17:16:27 11/29/2026
+Started Power Analysis at 10:47:11 12/08/2026
 
 
 Begin Processing Timing Library for Power Calculation
 /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.processing_unit.Route.enc/libs/mmmc/NangateOpenCellLibrary_typical.lib
-Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=95.45MB/5284.66MB/2382.79MB)
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=95.51MB/5282.40MB/2379.74MB)
 
 
 Begin Loading PGV Libraries for Power Calculation
 /home/krita/Desktop/digital_flow_2026/lab5/run/voltus.pgv/out/pgv/tech_pgv/techonly.cl
-Ended Loading PGV Libraries for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=96.55MB/5284.66MB/2383.87MB)
+Ended Loading PGV Libraries for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=96.61MB/5282.40MB/2380.82MB)
 
 
 Begin Processing Netlist for Power Calculation
-** INFO:  (VOLTUS_POWR-3013): Loading DEF file "/tmp/ssv_tmpdir_8027_EJ41m9/eps_out_8027.def.gz".
+** INFO:  (VOLTUS_POWR-3013): Loading DEF file "/tmp/ssv_tmpdir_13000_llhNK1/eps_out_13000.def.gz".
 
 
   Netlist Statistics:
     Cell         :  135
-    Instance     :  712
+    Instance     :  722
     Decap/Filler :  0
-    Net          :  905
+    Net          :  915
     Port         :  70
 
-Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=610.76MB/6823.09MB/2898.09MB)
+Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=610.75MB/6820.82MB/2894.98MB)
 
 
 
@@ -38,16 +38,16 @@ Rail status:
   0V    VSS
   
 
-Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.10MB/6823.09MB/2898.43MB)
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.09MB/6820.82MB/2895.32MB)
 
 
 Begin Processing Signal Net Parasitic for Power Calculation
 
   SPEF    : /home/krita/Desktop/digital_flow_2026/lab5/run/innovus_impl/out/processing_unit.typ.spef.gz
-    Name matched: 870/870
-    Annotation coverage for this file      : 870/903 (96.3455%)
+    Name matched: 884/884
+    Annotation coverage for this file      : 884/913 (96.8237%)
 
-Ended Processing Signal Net Parasitic for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.21MB/6823.09MB/2898.55MB)
+Ended Processing Signal Net Parasitic for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.21MB/6820.82MB/2895.43MB)
 Begin Processing Timing Window Data for Power Calculation
    clk(100MHz) 
 
@@ -58,58 +58,58 @@ Begin Processing Timing Window Data for Power Calculation
     Remove hierarchy from TWF (read_twf -strip_prefix)  : ""
     Waveform definitions parsed                         : 1
     Clock roots assigned/parsed                         : 1/1 (100%)
-    Timing windows assigned/parsed                      : 1808/1808 (100%)
-    Nets with timing windows/Nets in design             : 903/903 (100%)
+    Timing windows assigned/parsed                      : 1826/1826 (100%)
+    Nets with timing windows/Nets in design             : 913/913 (100%)
     Constants assigned/parsed                           : 0/0 (0%)
-    Nets with constants/Nets in design                  : 0/903 (0%)
+    Nets with constants/Nets in design                  : 0/913 (0%)
     External loads assigned/parsed                      : 0/0 (0%)
-    Slews assigned/parsed                               : 1810/1810 (100%)
-    Nets with slew/Nets in design                       : 903/903 (100%)
-    Slew range                                          : 5e-12s - 2.665e-10s
+    Slews assigned/parsed                               : 1826/1826 (100%)
+    Nets with slew/Nets in design                       : 913/913 (100%)
+    Slew range                                          : 5e-12s - 2.815e-10s
 
 
-Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.55MB/6825.09MB/2898.89MB)
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.54MB/6822.83MB/2895.80MB)
 
 
 Begin Processing VCD Vectors
-Ended Processing VCD Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.60MB/6825.09MB/2898.93MB)
+Ended Processing VCD Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.59MB/6822.83MB/2895.84MB)
 
 
 Begin Processing FSDB Vectors
-Ended Processing FSDB Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.61MB/6825.09MB/2898.94MB)
+Ended Processing FSDB Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.60MB/6822.83MB/2895.85MB)
 
 
 Begin Processing User Attributes
-Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.62MB/6825.09MB/2898.96MB)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.61MB/6822.83MB/2895.87MB)
 
 
 Begin Processing Signal Activity
 
 Starting Levelizing
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 10%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 20%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 30%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 40%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 50%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 60%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 70%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 80%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 90%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 10%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 20%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 30%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 40%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 50%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 60%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 70%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 80%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 90%
 
 Finished Levelizing
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
 
 Starting Activity Propagation
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 10%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 20%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 30%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 40%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 10%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 20%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 30%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 40%
 
 Finished Activity Propagation
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
-Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.88MB/6825.09MB/2899.21MB)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.87MB/6822.83MB/2896.12MB)
 
 
 Begin Power Analysis
@@ -128,27 +128,27 @@ Begin Power Analysis
 
 
 Starting Calculating power
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
  ... Calculating switching power
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 10%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 20%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 30%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 40%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 50%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 10%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 20%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 30%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 40%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 50%
  ... Calculating internal and leakage power
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 60%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 70%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 80%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 90%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 60%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 70%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 80%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 90%
 
 Finished Calculating power
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
   # of MSMV cell(s) missing power_level: 0
 Begin Processing set_power
-Ended Processing set_power: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.48MB/6825.09MB/2899.86MB)
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.47MB/6822.83MB/2896.77MB)
 Begin Processing set_power stats
-Ended Processing set_power stats: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.57MB/6825.09MB/2899.89MB)
-Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.57MB/6825.09MB/2899.89MB)
+Ended Processing set_power stats: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.56MB/6822.83MB/2896.80MB)
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.56MB/6822.83MB/2896.80MB)
 
 
 Begin Writing Current Files
@@ -162,20 +162,20 @@ Scheduling events using timing window information
 
 
 Starting Writing current file while scheduling
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT)
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 10%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 20%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 30%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 40%
-2026-Nov-29 17:16:31 (2026-Nov-29 14:16:31 GMT): 50%
-2026-Nov-29 17:16:32 (2026-Nov-29 14:16:32 GMT): 60%
-2026-Nov-29 17:16:32 (2026-Nov-29 14:16:32 GMT): 70%
-2026-Nov-29 17:16:32 (2026-Nov-29 14:16:32 GMT): 80%
-2026-Nov-29 17:16:32 (2026-Nov-29 14:16:32 GMT): 90%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 10%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 20%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 30%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 40%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 50%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 60%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 70%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 80%
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT): 90%
 
 Finished Writing current file while scheduling
-2026-Nov-29 17:16:32 (2026-Nov-29 14:16:32 GMT)
-Ended Writing Current Files: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=615.38MB/6825.09MB/2902.71MB)
+2026-Dec-08 10:47:16 (2026-Dec-08 07:47:16 GMT)
+Ended Writing Current Files: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=615.21MB/6822.83MB/2899.46MB)
 
 
 Power Analysis Statistics:
@@ -190,20 +190,20 @@ Begin Static Power Report Generation
 
 Total Power
 -----------------------------------------------------------------------------------------
-Total Internal Power:        0.17021794 	   54.2675%
-Total Switching Power:       0.11509202 	   36.6927%
-Total Leakage Power:         0.02835482 	    9.0398%
-Total Power:                 0.31366478
+Total Internal Power:        0.16961095 	   53.8683%
+Total Switching Power:       0.11672410 	   37.0715%
+Total Leakage Power:         0.02852736 	    9.0603%
+Total Power:                 0.31486241
 -----------------------------------------------------------------------------------------
 ** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
 
-Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=615.69MB/6825.09MB/2903.05MB)
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=615.52MB/6822.83MB/2899.82MB)
 
 
 Begin Creating Binary Database
-Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1131.80MB/8363.52MB/3419.13MB)
-Finished Power Analysis at 17:16:32 11/29/2026 (cpu=0:00:01, real=0:00:05, peak mem=3419.14MB)
-Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:47, real=0:00:34, mem=3419.14MB)
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1131.68MB/8361.25MB/3415.93MB)
+Finished Power Analysis at 10:47:16 12/08/2026 (cpu=0:00:01, real=0:00:05, peak mem=3415.93MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:47, real=0:00:36, mem=3415.93MB)
 
 
 

@@ -7,7 +7,7 @@
         }
     },
     "cellview_file": ".\/work\/VDD.cell.views",
-    "temporary_directory": "\/tmp\/ssv_tmpdir_2330_xRrT4Y",
+    "temporary_directory": "\/tmp\/ssv_tmpdir_10710_Qsky2x",
     "pgdb_path": ".\/work\/",
     "use_def_pins": "true",
     "sfedb_path": ".\/work\/SFEDB",

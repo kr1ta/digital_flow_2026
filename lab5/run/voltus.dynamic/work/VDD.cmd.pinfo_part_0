@@ -9,7 +9,7 @@ Cell FILLCELL_X32 is ignored.
 Cell FILLCELL_X4 is ignored.
 Cell FILLCELL_X1 is ignored.
 
-Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=163.78MB/5406.29MB/3419.14MB)
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=163.82MB/5404.04MB/3415.93MB)
 
 Begin Parasitic Extraction
 
@@ -28,16 +28,16 @@ VDD
 Some effects indicate n/a because of non-availability of relevant input
 data (or) requested to be off.
 
-   0% at 17:16:54 11/29/2026 
+   0% at 10:47:39 12/08/2026 
 
- 100% at 17:16:54 11/29/2026 
+ 100% at 10:47:39 12/08/2026 
 
-Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=168.50MB/5429.80MB/3419.14MB)
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=168.55MB/5427.55MB/3415.93MB)
 
 Hostname miet-cad-edu
 
-Wall clock 5.452283
+Wall clock 5.455625
 
-CPU time 0.580857
+CPU time 0.581453
 
-Peak memory (process): 265592832
+Peak memory (process): 265588736

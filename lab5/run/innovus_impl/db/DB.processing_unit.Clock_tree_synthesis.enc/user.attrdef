@@ -1,4 +1,3 @@
-define_attribute cts_rnd_flexible_htree_exploration_min_sink_pitch -data_type double -obj_type root -category cts -help_string {The minimum sink pitch in any dimension in user units below which the sink grid template is rejected} -default_value {20.0} -hidden -quiet
 define_attribute cts_rnd_macro_skewing_macro_pin_count -data_type int -obj_type root -category cts -help_string {The threshold for the minimum number of pins a cell needs to have to be considered a macro.} -default_value {40} -hidden -quiet
 define_attribute cts_rnd_macro_skewing_max_paths -data_type int -obj_type root -category cts -help_string {The maximum number of paths considered in the fanout of macro output pins.} -default_value {500} -hidden -quiet
 define_attribute cts_rnd_macro_skewing_max_slack_safety_factor -data_type double -obj_type root -category cts -help_string {The slack increase over the primary half-corner considered when determining critical paths.} -default_value {1.5} -hidden -quiet
@@ -23,97 +22,15 @@ define_attribute cts_rnd_trunk_skewing_score_option -data_type string -obj_type 
 define_attribute cts_rnd_trunk_skewing_skewing_mode -data_type string -obj_type root -category cts -help_string {Skewing mode: {trunk sink}.} -default_value {trunk} -hidden -quiet
 define_attribute cts_rnd_trunk_skewing_timing_update_mode -data_type string -obj_type root -category cts -help_string {Timing update mode: {full, incremental}.} -default_value {full} -hidden -quiet
 define_attribute cts_virtual_skewing_skew_epsilon -data_type double -obj_type root -category cts -help_string {skip skews below this threshold (in ns).} -default_value {0.001} -hidden -quiet
-define_attribute do_not_show_joules_log_on_error -data_type bool -obj_type root -category joules -help_string {Do not show child joules process log upon error.} -default_value {false} -hidden -quiet
-define_attribute joules_batch_eval_command -data_type string -obj_type root -category joules -help_string {The unix command to submit jobs to a server farm using eval of this command, when batch mode is chosen. It overrides joules_batch_script.} -hidden -quiet
 define_attribute joules_batch_script -data_type string -obj_type root -category joules -help_string {The unix command to submit jobs to a server farm.  Recommended settings are 'bsub -q <queuename> -o /dev/null -J <job_name>'.} -default_value {bsub} -hidden -quiet
-proc jls::ckattr_jls_exe {obj args} {
-
-  # assure that specified executable is ok
-  if {$args eq "default_search_order"} {
-    # default value - return ok
-    return 1
-  } elseif {[auto_execok $args] eq ""} {
-    jls::puts_send "Can not find specified executable: $args"
-    return 0
-  }
-  return 1
-}
-define_attribute joules_executable -data_type string -obj_type root -category joules -help_string {Joules executable to be used for encapsulated runs.} -check_function {jls::ckattr_jls_exe} -default_value {/local/tools/cadence/DDI/23.10.000/bin/joules} -hidden -quiet
+define_attribute joules_executable -data_type string -obj_type root -category joules -help_string {Joules executable to be used for encapsulated runs.} -check_function {jls::ckattr_jls_exe} -default_value {default_search_order} -hidden -quiet
 define_attribute joules_extra_pin_mapping_rule -data_type string -obj_type root -category joules -help_string {Modify name while reading stimulus in replay.} -hidden -quiet
 define_attribute joules_launch_args -data_type string -obj_type root -category joules -help_string {The command line arguments that need to be passed to Joules while launching it.} -hidden -quiet
 define_attribute joules_launch_global_timeout -data_type int -obj_type root -category joules -help_string {Global launch timeout in s.} -default_value {2400} -hidden -quiet
 define_attribute joules_launch_initial_connection_timeout -data_type int -obj_type root -category joules -help_string {Launch timeout in s.} -default_value {1200} -hidden -quiet
-define_attribute joules_launch_license -data_type string -obj_type root -category joules -help_string {The first license to be used to start Joules.} -hidden -quiet
 define_attribute joules_launch_parallel_jobs -data_type bool -obj_type root -category joules -help_string {Launch parallel Joules jobs.} -default_value {true} -hidden -quiet
 define_attribute joules_launch_with_batch_command -data_type bool -obj_type root -category joules -help_string {Launch Joules with batch command.} -default_value {false} -hidden -quiet
 define_attribute joules_num_launch_attempts -data_type int -obj_type root -category joules -help_string {Number of launch attempts.} -default_value {5} -hidden -quiet
-proc jls::ckattr_lec_exe {obj args} {
-
-  # assure that specified executable is ok
-  if {[auto_execok $args] eq ""} {
-    jls::puts_send "Can not find specified executable: $args"
-    return 0
-  }
-  return 1
-}
 define_attribute lec_executable -data_type string -obj_type root -category joules -help_string {LEC executable to be used for xreplay runs.} -check_function {jls::ckattr_lec_exe} -hidden -quiet
-proc jls::ckattr_liberate_exe {obj args} {
-
-  # assure that specified executable is ok
-  if {[auto_execok $args] eq ""} {
-    jls::puts_send "Can not find specified executable: $args"
-    return 0
-  }
-  return 1
-}
 define_attribute liberate_executable -data_type string -obj_type root -category joules -help_string {Liberate executable to be used for xreplay runs.} -check_function {jls::ckattr_liberate_exe} -hidden -quiet
-define_attribute rpi_version -data_type string -obj_type root -category pi -help_string {UPF/CPF file version specified with read_power_intent command.} -hidden -quiet
-define_attribute show_joules_log_lines -data_type int -obj_type root -category joules -help_string {Dump Child Processes Joules logs in Innovus.} -default_value {0} -hidden -quiet
-proc jls::sanity_check_for_xreplay_dump_annotation_info {obj args} {
-
-  # assure that specified value is ok
-  set args_str  {*}$args
-  set vals [split $args_str " "]
-  set pin_type {in out clock enable all}
-  set annotation_type {asserted unasserted unconnected non_toggle all}
-  set obj_type {port port_dft seq comb reg reg_dft mem mem_dft icgc latch bbox pad pm mux drivers rtl_drivers all}
-  #format for show_details option for report_sdb_annotation: <obj_type>[:<annotation_type>[:<pin_prop_type>]]
-  foreach val $vals {
-      set show_details_value [split $val ":"]
-      set length [llength $show_details_value]
-      if { $length > 0 && ( [llength [lsearch -all $obj_type [lindex $show_details_value 0] ] ] == 0) } {
-          puts "Error   : Invalid $val is given for attribute xreplay_dump_annotation_info." 
-          return 0
-      }
-      if { $length > 1 && ( [llength [lsearch -all $annotation_type [lindex $show_details_value 1] ] ] == 0) } {
-          puts "Error   : Invalid $val is given for attribute xreplay_dump_annotation_info." 
-          return 0
-      }
-      if { $length > 2 && ( [llength [lsearch -all $pin_type [lindex $show_details_value 2] ] ] == 0) } {
-          puts "Error   : Invalid $val is given for attribute xreplay_dump_annotation_info." 
-          return 0
-      }
-  }
-  return 1
-}
-define_attribute xreplay_dump_annotation_info -data_type string -obj_type root -category joules -help_string {Attribute will pass arguments to xreplay_stimulus command.} -check_function {jls::sanity_check_for_xreplay_dump_annotation_info} -hidden -quiet
-define_attribute xreplay_extra_options -data_type string -obj_type root -category joules -help_string {Attribute will pass arguments to xreplay command.} -hidden -quiet
-proc jls::ckattr_xrun_exe {obj args} {
-
-  # assure that specified executable is ok
-  if {[auto_execok $args] eq ""} {
-    jls::puts_send "Can not find specified executable: $args"
-    return 0
-  }
-  return 1
-}
 define_attribute xrun_executable -data_type string -obj_type root -category joules -help_string {Xrun executable to be used for xreplay runs.} -check_function {jls::ckattr_xrun_exe} -hidden -quiet
-define_attribute commented -data_type bool -obj_type formal_verification_constraint -category dft -help_string {Commented.} -default_value {false} -hidden -quiet
-define_attribute equivalent_port -data_type string -obj_type formal_verification_constraint -category dft -help_string {Equivalent port.} -hidden -quiet
-define_attribute golden -data_type string -obj_type formal_verification_constraint -category dft -help_string {Golden constraint.} -hidden -quiet
-define_attribute modtype -data_type string -obj_type formal_verification_constraint -category dft -help_string {Module type.} -hidden -quiet
-define_attribute module -data_type object -obj_type formal_verification_constraint -category dft -help_string {Module.} -hidden -quiet
-define_attribute pindir -data_type string -obj_type formal_verification_constraint -category dft -help_string {Pin directory.} -hidden -quiet
-define_attribute pintype -data_type string -obj_type formal_verification_constraint -category dft -help_string {Pin type.} -hidden -quiet
-define_attribute revised -data_type string -obj_type formal_verification_constraint -category dft -help_string {Revised constraint.} -hidden -quiet
-define_attribute tool_derived -data_type bool -obj_type formal_verification_constraint -category dft -help_string {Tool derived.} -default_value {false} -hidden -quiet

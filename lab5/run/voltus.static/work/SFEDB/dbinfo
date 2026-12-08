@@ -8,8 +8,8 @@ maxY: 2012100
 dbUnit: 10000 
 maxDEFUnit: 2000 
 HALO: 12 
-totalNumCells: 712 
-totalNumIgnoredCells: 4003 
+totalNumCells: 722 
+totalNumIgnoredCells: 4251 
 hasCellInstNameIDMap: 1 
 globalDelimiter: / 
 defInstDataFile: defInstData 

@@ -4,11 +4,11 @@
 *  Version: v23.10-p002_1 (11/19/2023 21:54:33)
 *  Excecutable: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler
 *  Command Line: -nt 1 -usecellid -session_file ./work/sfe.session -cmd ./work/voltus_scheduler.cmd 
-*  Run by krita on Sun Nov 29 17:11:14 2026
+*  Run by krita on Tue Dec  8 10:45:27 2026
 *  Hostname: miet-cad-edu
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
-Started Voltus Scheduler at 17:11:13 11/29/2026
+Started Voltus Scheduler at 10:45:26 12/08/2026
 
 Extraction option setup as:
 setenv gray_data NONE
@@ -16,21 +16,21 @@ setenv enable_cluster_overhang_via false
 setenv enable_dfm_mask_conflict_shape false
 Begin Preparing Data for Parasitic Extraction
  * Begin Load cell library
- * Ended Load cell library: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=10.61MB/6674.29MB/2840.87MB) TimeFromStart: 1.85s Mem: 10.72MB
+ * Ended Load cell library: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=10.66MB/6664.45MB/2839.87MB) TimeFromStart: 1.52s Mem: 10.77MB
 
  * Begin Pre-parse DEF and build hierachy
 Number of cell instances that miss model definition from library (.cl): 5
 Please see ./work/missingLibModelCell.out for model names. Those cells will be ignored in analysis.
- * Ended Pre-parse DEF and build hierachy: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=31.73MB/6689.29MB/2861.91MB) TimeFromStart: 2.40s Mem: 31.76MB
+ * Ended Pre-parse DEF and build hierachy: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=31.77MB/6679.46MB/2860.90MB) TimeFromStart: 2.16s Mem: 31.80MB
 
  * Begin Flatten, partition and dump design
  * Begin Create cell name DB
- * Ended Create cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=547.70MB/8227.71MB/3377.99MB) TimeFromStart: 2.88s Mem: 547.84MB
+ * Ended Create cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=547.74MB/8217.88MB/3376.99MB) TimeFromStart: 2.76s Mem: 547.89MB
 
  * Begin Write cell name DB
- * Ended Write cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=547.84MB/8227.71MB/3378.00MB) TimeFromStart: 2.89s Mem: 547.85MB
+ * Ended Write cell name DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=547.89MB/8217.88MB/3377.00MB) TimeFromStart: 2.76s Mem: 547.91MB
 
- * Ended Flatten, partition and dump design: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=543.96MB/8227.71MB/3378.00MB) TimeFromStart: 2.95s Mem: 543.96MB
+ * Ended Flatten, partition and dump design: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=544.06MB/8217.88MB/3377.00MB) TimeFromStart: 2.84s Mem: 544.06MB
 
 Extracting following DFM effects:
 MetalFill        : n/a
@@ -42,10 +42,10 @@ R(w,s) Effects   : n/a
 R(sw,st) Effects : n/a
 TC(w) Effects    : n/a
 Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
-Ended Preparing Data for Parasitic Extraction: (cpu=0:00:01, real=0:00:01, mem(process/total/peak)=19.68MB/8227.69MB/3378.00MB)
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:01, real=0:00:01, mem(process/total/peak)=19.77MB/8217.86MB/3377.00MB)
 
-Finished Voltus Scheduler at 17:11:15 11/29/2026 (cpu=0:00:01, real=0:00:02, peak mem=3378.00MB)
-Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:51, real=0:00:38, mem=2849.84MB)
+Finished Voltus Scheduler at 10:45:28 12/08/2026 (cpu=0:00:01, real=0:00:02, peak mem=3377.00MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:49, real=0:00:37, mem=2848.87MB)
 
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 *  Voltus Scheduler (RC extraction scheduler)
@@ -53,11 +53,11 @@ Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:51, r
 *  Version: v23.10-p002_1 (11/19/2023 21:54:33)
 *  Excecutable: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler
 *  Command Line: -skip_prep -nt 1 -usecellid -session_file ./work/sfe.session -cmd ./work/voltus_scheduler.cmd -zx /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_extractor 
-*  Run by krita on Sun Nov 29 17:11:15 2026
+*  Run by krita on Tue Dec  8 10:45:28 2026
 *  Hostname: miet-cad-edu
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
-Started Voltus Scheduler at 17:11:15 11/29/2026
+Started Voltus Scheduler at 10:45:27 12/08/2026
 
 Extraction option setup as:
 setenv gray_data NONE
@@ -65,12 +65,12 @@ setenv enable_cluster_overhang_via false
 setenv enable_dfm_mask_conflict_shape false
 Begin Parasitic Extraction
 Extracting Progress:
-    0% at 17:11:16 11/29/2026
-Extraction command for partition 0: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_extractor -vstorm -partition 0 -partition_bbox 0 -2147483648 2012100 2147483647 -sfedb ./work/SFEDB -cachedir /tmp/ssv_tmpdir_2330_xRrT4Y/zx_tmp_miet-cad-edu_2994/4meZQ9 -cmd ./work/VSS.cmd
-Extraction command for partition 0: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_extractor -vstorm -partition 0 -partition_bbox 0 -2147483648 2012100 2147483647 -sfedb ./work/SFEDB -cachedir /tmp/ssv_tmpdir_2330_xRrT4Y/zx_tmp_miet-cad-edu_2994/4meZQ9 -cmd ./work/VDD.cmd
-   50% at 17:11:21 11/29/2026
-  100% at 17:11:26 11/29/2026
-Ended Parasitic Extraction: (cpu=0:00:01, real=0:00:10, mem(process/total/peak)=7.86MB/6674.26MB/3378.00MB)
+    0% at 10:45:28 12/08/2026
+Extraction command for partition 0: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_extractor -vstorm -partition 0 -partition_bbox 0 -2147483648 2012100 2147483647 -sfedb ./work/SFEDB -cachedir /tmp/ssv_tmpdir_10710_Qsky2x/zx_tmp_miet-cad-edu_11439/Mf1Uux -cmd ./work/VSS.cmd
+Extraction command for partition 0: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_extractor -vstorm -partition 0 -partition_bbox 0 -2147483648 2012100 2147483647 -sfedb ./work/SFEDB -cachedir /tmp/ssv_tmpdir_10710_Qsky2x/zx_tmp_miet-cad-edu_11439/Mf1Uux -cmd ./work/VDD.cmd
+   50% at 10:45:34 12/08/2026
+  100% at 10:45:40 12/08/2026
+Ended Parasitic Extraction: (cpu=0:00:01, real=0:00:11, mem(process/total/peak)=7.86MB/6664.43MB/3377.00MB)
 
-Finished Voltus Scheduler at 17:11:26 11/29/2026 (cpu=0:00:01, real=0:00:11, peak mem=3003.49MB)
-Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:51, real=0:00:49, mem=2838.15MB)
+Finished Voltus Scheduler at 10:45:40 12/08/2026 (cpu=0:00:01, real=0:00:13, peak mem=3002.44MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:49, real=0:00:49, mem=2837.09MB)
